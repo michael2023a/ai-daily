@@ -1,0 +1,39 @@
+# AI 日报生成器依赖
+# Python 3.10+
+
+# 异步HTTP请求
+aiohttp>=3.9.0
+
+# RSS解析
+feedparser>=6.0.10
+
+# 网页正文提取（用于Hacker News等）
+trafilatura>=1.6.0
+
+# 文本相似度去重
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.23.0
+
+# 编码检测
+chardet>=5.2.0
+
+# YAML配置
+PyYAML>=6.0.1
+
+# HTML模板
+Jinja2>=3.1.2
+
+# 邮件发送（内置smtplib，无需额外依赖）
+
+# API调用
+openai>=1.10.0  # Kimi使用OpenAI兼容接口
+google-generativeai>=0.3.0  # Gemini
+
+# 日期处理
+python-dateutil>=2.8.2
+
+# 异步支持
+asyncio-throttle>=1.0.2
+
+# 日志增强
+colorlog>=6.8.0

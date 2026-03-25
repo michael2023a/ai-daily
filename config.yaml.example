@@ -1,0 +1,105 @@
+# AI 日报生成器配置文件
+# 请复制此文件为 config.yaml 并填入实际值
+
+# AI 后端配置（kimi 或 gemini）
+ai_backend: kimi
+
+# Kimi API 配置（OpenAI 兼容接口）
+kimi:
+  api_key: "YOUR_KIMI_API_KEY"
+  base_url: "https://api.moonshot.cn/v1"
+  model: "moonshot-v1-8k"  # 或 moonshot-v1-32k
+
+# Gemini API 配置
+gemini:
+  api_key: "YOUR_GEMINI_API_KEY"
+  model: "gemini-pro"
+
+# RSS 源配置
+rss_feeds:
+  - name: "TechCrunch AI"
+    url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+    language: "en"
+    
+  - name: "Hacker News"
+    url: "https://hnrss.org/newest?points=100"
+    language: "en"
+    need_full_content: true  # 需要抓取原网页
+    
+  - name: "Instrumental"
+    url: "https://www.instrumentalcomms.com/blog/rss.xml"
+    language: "en"
+    
+  - name: "布沙伊洞穴"
+    url: "https://bushaicave.com/feed/"
+    language: "zh"
+    
+  - name: "TechPuts"
+    url: "https://techputs.com/category/news/feed/"
+    language: "zh"
+    
+  - name: "AI News"
+    url: "https://rss.app/feeds/XfSbeuWclE9vCgI5.xml"
+    language: "en"
+
+# 评分配置
+scoring:
+  # 各维度权重
+  tech_breakthrough_weight: 1.0      # 技术突破性
+  business_impact_weight: 1.0        # 商业影响力
+  timeliness_weight: 1.0             # 时效性
+  
+  # 时效性加分（24小时内发布）
+  timeliness_bonus: 2
+  
+  # 中文源加分
+  chinese_source_bonus: 1
+  
+  # 最低分数阈值（低于此分数不进入日报）
+  min_score: 5
+
+# 内容生成配置
+content:
+  # 日报条目数量
+  top_n: 15
+  # 摘要字数限制
+  summary_length: 50
+
+# 输出模式配置
+output:
+  # 模式：email 或 local
+  mode: local
+  
+  # 本地模式配置
+  local:
+    output_dir: "./output"
+    filename: "daily_{date}.html"
+  
+  # 邮件模式配置
+  email:
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    smtp_username: "your_email@gmail.com"
+    smtp_password: "YOUR_APP_PASSWORD"
+    from_addr: "your_email@gmail.com"
+    to_addrs:
+      - "recipient@example.com"
+    subject: "AI 日报 - {date}"
+
+# 日志配置
+logging:
+  level: INFO
+  file: "logs/daily.log"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# 缓存配置
+cache:
+  # 已处理文章缓存文件
+  processed_file: "processed.json"
+  # 缓存保留天数（超过此天数的记录自动清理）
+  retention_days: 30
+
+# 去重配置
+dedup:
+  # 标题相似度阈值（0-100）
+  similarity_threshold: 85
