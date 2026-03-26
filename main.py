@@ -90,7 +90,10 @@ async def run_daily_generator(
     
     # 2. 抓取RSS
     logger.info("\n[步骤1] 抓取RSS源...")
-    fetcher = RSSFetcher(timeout=30, max_concurrent=6)
+    fetch_config = config.get('fetch', {})
+    max_articles_per_feed = fetch_config.get('max_articles_per_feed', 0)
+    fetcher = RSSFetcher(timeout=30, max_concurrent=6, max_articles_per_feed=max_articles_per_feed)
+
     feeds = config.get('rss_feeds', [])
     
     all_articles = await fetcher.fetch_all_feeds(feeds)

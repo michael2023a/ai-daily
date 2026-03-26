@@ -12,7 +12,7 @@ from typing import List, Dict, Any, Optional
 from pathlib import Path
 
 from openai import AsyncOpenAI
-import google.generativeai as genai
+from google import genai
 
 logger = logging.getLogger(__name__)
 
@@ -36,7 +36,7 @@ class AIAnalyzer:
             
         elif self.backend == 'gemini':
             gemini_config = config.get('gemini', {})
-            genai.configure(api_key=gemini_config.get('api_key'))
+            self.gemini_client = genai.Client(api_key=gemini_config.get('api_key'))
             self.model = gemini_config.get('model', 'gemini-3-flash-preview')
         
         logger.info(f"AI后端初始化: {self.backend}")
@@ -123,8 +123,10 @@ class AIAnalyzer:
     
     async def _call_gemini(self, prompt: str) -> str:
         """调用Gemini API"""
-        model = genai.GenerativeModel(self.model)
-        response = await model.generate_content_async(prompt)
+        response = await self.gemini_client.aio.models.generate_content(
+            model=self.model,
+            contents=prompt
+        )
         return response.text
     
     def _parse_analysis(self, result: str) -> Dict[str, Any]:

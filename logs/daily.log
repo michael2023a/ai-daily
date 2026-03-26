@@ -1,0 +1,1664 @@
+2026-03-26 02:01:42,676 - __main__ - INFO - ==================================================
+2026-03-26 02:01:42,676 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 02:01:42,676 - __main__ - INFO - 时间: 2026-03-26 02:01:42
+2026-03-26 02:01:42,676 - __main__ - INFO - ==================================================
+2026-03-26 02:01:42,676 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 02:01:42,676 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 02:01:42,676 - fetcher - INFO - 开始并发抓取 6 个RSS源
+2026-03-26 02:01:42,676 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 02:01:42,677 - fetcher - INFO - 开始抓取: Hacker News (https://hnrss.org/newest?points=100)
+2026-03-26 02:01:42,677 - fetcher - INFO - 开始抓取: Instrumental (https://www.instrumentalcomms.com/blog/rss.xml)
+2026-03-26 02:01:42,677 - fetcher - INFO - 开始抓取: 布沙伊洞穴 (https://bushaicave.com/feed/)
+2026-03-26 02:01:42,677 - fetcher - INFO - 开始抓取: TechPuts (https://techputs.com/category/news/feed/)
+2026-03-26 02:01:42,677 - fetcher - INFO - 开始抓取: AI News (https://rss.app/feeds/XfSbeuWclE9vCgI5.xml)
+2026-03-26 02:01:42,968 - fetcher - ERROR - HTTP 404: https://rss.app/feeds/XfSbeuWclE9vCgI5.xml
+2026-03-26 02:01:42,969 - fetcher - ERROR - 抓取失败: AI News
+2026-03-26 02:01:42,978 - fetcher - ERROR - HTTP 403: https://www.instrumentalcomms.com/blog/rss.xml
+2026-03-26 02:01:42,978 - fetcher - ERROR - 抓取失败: Instrumental
+2026-03-26 02:01:43,058 - fetcher - INFO - 抓取完成: 布沙伊洞穴 (10 篇)
+2026-03-26 02:01:43,301 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 02:01:43,769 - fetcher - INFO - 抓取完成: TechPuts (10 篇)
+2026-03-26 02:01:48,994 - fetcher - INFO - 提取完整正文: Hacker News (20 篇)
+2026-03-26 02:01:49,018 - fetcher - ERROR - HTTP 403: https://www.latimes.com/business/story/2026-03-25/jury-says-meta-knowingly-harmed-children-for-profit-awarding-landmark-verdict
+2026-03-26 02:01:49,545 - fetcher - ERROR - HTTP 403: https://www.wsj.com/world/europe/spies-lies-and-fake-investors-in-disguise-how-plotters-tried-to-flip-a-european-election-1f42b39a
+2026-03-26 02:01:50,076 - fetcher - ERROR - HTTP 403: https://www.nytimes.com/2026/03/25/us/politics/supreme-court-cox-music-copyright.html
+2026-03-26 02:02:28,499 - fetcher - ERROR - 请求失败 https://tildeweb.nl/~michiel/httpxyz.html: 
+2026-03-26 02:02:50,493 - fetcher - ERROR - 请求失败 https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42922-AR_601-210-000-WEB-1.pdf: Cannot connect to host armypubs.army.mil:443 ssl:default [Temporary failure in name resolution]
+2026-03-26 02:02:58,529 - fetcher - INFO - 抓取完成: Hacker News (20 篇)
+2026-03-26 02:02:58,529 - fetcher - INFO - 总计抓取 60 篇文章
+2026-03-26 02:02:58,529 - __main__ - INFO - 抓取完成: 60 篇文章
+2026-03-26 02:02:58,529 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 02:02:58,567 - __main__ - INFO - 去重后: 51 篇文章
+2026-03-26 02:02:58,567 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 02:02:58,568 - __main__ - INFO - 待处理: 51 篇新文章
+2026-03-26 02:02:58,568 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 02:02:58,580 - analyzer - INFO - AI后端初始化: kimi
+2026-03-26 02:02:58,580 - analyzer - INFO - 开始AI分析 51 篇文章
+2026-03-26 02:02:59,049 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:02:59,051 - analyzer - ERROR - AI分析失败: Instagram to Alert Parents if Teens Search for Sui - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:02:59,051 - analyzer - INFO - 分析进度: 1/51 - Instagram to Alert Parents if 
+2026-03-26 02:02:59,824 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:02:59,826 - analyzer - ERROR - AI分析失败: ChatGPT Uninstalls Surge 295% After OpenAI’s DoD D - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:02:59,826 - analyzer - INFO - 分析进度: 2/51 - ChatGPT Uninstalls Surge 295% 
+2026-03-26 02:03:00,670 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:00,672 - analyzer - ERROR - AI分析失败: Apple Launches iPhone 17e With Advanced AI Feature - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:00,672 - analyzer - INFO - 分析进度: 3/51 - Apple Launches iPhone 17e With
+2026-03-26 02:03:01,447 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:01,449 - analyzer - ERROR - AI分析失败: Microsoft’s “Project Helix” Revealed as Codename f - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:01,449 - analyzer - INFO - 分析进度: 4/51 - Microsoft’s “Project Helix” Re
+2026-03-26 02:03:02,296 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:02,298 - analyzer - ERROR - AI分析失败: Countries Moving to Ban Social Media for Children  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:02,298 - analyzer - INFO - 分析进度: 5/51 - Countries Moving to Ban Social
+2026-03-26 02:03:02,933 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:02,934 - analyzer - ERROR - AI分析失败: One-Minute Daily AI News 3/15/2026 - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:02,934 - analyzer - INFO - 分析进度: 6/51 - One-Minute Daily AI News 3/15/
+2026-03-26 02:03:03,763 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:03,764 - analyzer - ERROR - AI分析失败: Instagram DMs Will Lose End-to-End Encryption Afte - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:03,764 - analyzer - INFO - 分析进度: 7/51 - Instagram DMs Will Lose End-to
+2026-03-26 02:03:04,532 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:04,534 - analyzer - ERROR - AI分析失败: The Dictionary Sues OpenAI Over AI Training Data - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:04,534 - analyzer - INFO - 分析进度: 8/51 - The Dictionary Sues OpenAI Ove
+2026-03-26 02:03:05,400 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:05,401 - analyzer - ERROR - AI分析失败: Facebook Pays Creators to Attract Them From TikTok - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:05,401 - analyzer - INFO - 分析进度: 9/51 - Facebook Pays Creators to Attr
+2026-03-26 02:03:06,232 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:06,234 - analyzer - ERROR - AI分析失败: Experimental AI agent breaks out of test environme - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:06,234 - analyzer - INFO - 分析进度: 10/51 - Experimental AI agent breaks o
+2026-03-26 02:03:07,067 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:07,068 - analyzer - ERROR - AI分析失败: Elon Musk unveils $25 billion Terafab chip project - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:07,069 - analyzer - INFO - 分析进度: 11/51 - Elon Musk unveils $25 billion 
+2026-03-26 02:03:07,887 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:07,888 - analyzer - ERROR - AI分析失败: Doss raises $55M for AI inventory management that  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:07,889 - analyzer - INFO - 分析进度: 12/51 - Doss raises $55M for AI invent
+2026-03-26 02:03:08,641 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:08,642 - analyzer - ERROR - AI分析失败: Talat’s AI meeting notes stay on your machine, not - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:08,642 - analyzer - INFO - 分析进度: 13/51 - Talat’s AI meeting notes stay 
+2026-03-26 02:03:09,487 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:09,488 - analyzer - ERROR - AI分析失败: OpenAI adds open source tools to help developers b - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:09,488 - analyzer - INFO - 分析进度: 14/51 - OpenAI adds open source tools 
+2026-03-26 02:03:10,320 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:10,321 - analyzer - ERROR - AI分析失败: Google TV’s new Gemini features keep fans updated  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:10,321 - analyzer - INFO - 分析进度: 15/51 - Google TV’s new Gemini feature
+2026-03-26 02:03:11,100 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:11,102 - analyzer - ERROR - AI分析失败: OpenAI’s plans to make ChatGPT more like Amazon ar - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:11,103 - analyzer - INFO - 分析进度: 16/51 - OpenAI’s plans to make ChatGPT
+2026-03-26 02:03:11,865 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:11,866 - analyzer - ERROR - AI分析失败: Arm is releasing the first in-house chip in its 35 - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:11,866 - analyzer - INFO - 分析进度: 17/51 - Arm is releasing the first in-
+2026-03-26 02:03:12,637 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:12,638 - analyzer - ERROR - AI分析失败: Databricks bought two startups to underpin its new - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:12,638 - analyzer - INFO - 分析进度: 18/51 - Databricks bought two startups
+2026-03-26 02:03:13,478 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:13,479 - analyzer - ERROR - AI分析失败: Spotify tests new tool to stop AI slop from being  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:13,480 - analyzer - INFO - 分析进度: 19/51 - Spotify tests new tool to stop
+2026-03-26 02:03:14,307 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:14,308 - analyzer - ERROR - AI分析失败: Anthropic hands Claude Code more control, but keep - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:14,308 - analyzer - INFO - 分析进度: 20/51 - Anthropic hands Claude Code mo
+2026-03-26 02:03:15,084 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:15,086 - analyzer - ERROR - AI分析失败: Disney Exits OpenAI Deal After AI Giant Shutters S - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:15,086 - analyzer - INFO - 分析进度: 21/51 - Disney Exits OpenAI Deal After
+2026-03-26 02:03:15,914 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:15,915 - analyzer - ERROR - AI分析失败: I wanted to build vertical SaaS for pest control,  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:15,916 - analyzer - INFO - 分析进度: 22/51 - I wanted to build vertical Saa
+2026-03-26 02:03:16,769 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:16,771 - analyzer - ERROR - AI分析失败: Jury finds Meta liable in case over child sexual e - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:16,771 - analyzer - INFO - 分析进度: 23/51 - Jury finds Meta liable in case
+2026-03-26 02:03:17,526 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:17,527 - analyzer - ERROR - AI分析失败: Kentucky woman rejects $26M offer to turn her farm - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:17,528 - analyzer - INFO - 分析进度: 24/51 - Kentucky woman rejects $26M of
+2026-03-26 02:03:18,364 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:18,365 - analyzer - ERROR - AI分析失败: A Compiler Writing Journey - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:18,370 - analyzer - INFO - 分析进度: 25/51 - A Compiler Writing Journey
+2026-03-26 02:03:19,145 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:19,146 - analyzer - ERROR - AI分析失败: OpenAI’s Sora was the creepiest app on your phone  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:19,146 - analyzer - INFO - 分析进度: 26/51 - OpenAI’s Sora was the creepies
+2026-03-26 02:03:19,967 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:19,968 - analyzer - ERROR - AI分析失败: Flighty Airports - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:19,969 - analyzer - INFO - 分析进度: 27/51 - Flighty Airports
+2026-03-26 02:03:20,725 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:20,726 - analyzer - ERROR - AI分析失败: Data centers are transitioning from AC to DC - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:20,727 - analyzer - INFO - 分析进度: 28/51 - Data centers are transitioning
+2026-03-26 02:03:21,495 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:21,496 - analyzer - ERROR - AI分析失败: With $3.5B in fresh capital, Kleiner Perkins is go - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:21,496 - analyzer - INFO - 分析进度: 29/51 - With $3.5B in fresh capital, K
+2026-03-26 02:03:22,321 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:22,323 - analyzer - ERROR - AI分析失败: VitruvianOS – Desktop Linux Inspired by the BeOS - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:22,323 - analyzer - INFO - 分析进度: 30/51 - VitruvianOS – Desktop Linux In
+2026-03-26 02:03:23,175 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:23,176 - analyzer - ERROR - AI分析失败: Regular army and reserve components enlistment pro - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:23,177 - analyzer - INFO - 分析进度: 31/51 - Regular army and reserve compo
+2026-03-26 02:03:24,012 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:24,014 - analyzer - ERROR - AI分析失败: Miscellanea: The War in Iran - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:24,014 - analyzer - INFO - 分析进度: 32/51 - Miscellanea: The War in Iran
+2026-03-26 02:03:24,862 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:24,864 - analyzer - ERROR - AI分析失败: TurboQuant: Redefining AI efficiency with extreme  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:24,864 - analyzer - INFO - 分析进度: 33/51 - TurboQuant: Redefining AI effi
+2026-03-26 02:03:25,629 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:25,630 - analyzer - ERROR - AI分析失败: Why I forked httpx - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:25,630 - analyzer - INFO - 分析进度: 34/51 - Why I forked httpx
+2026-03-26 02:03:26,470 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:26,471 - analyzer - ERROR - AI分析失败: Meta told to pay $375M for misleading users over c - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:26,472 - analyzer - INFO - 分析进度: 35/51 - Meta told to pay $375M for mis
+2026-03-26 02:03:27,237 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:27,238 - analyzer - ERROR - AI分析失败: I tried to prove I'm not AI. My aunt wasn't convin - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:27,238 - analyzer - INFO - 分析进度: 36/51 - I tried to prove I'm not AI. M
+2026-03-26 02:03:27,995 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:27,997 - analyzer - ERROR - AI分析失败: Lucid Bots raises $20M to keep up with demand for  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:27,997 - analyzer - INFO - 分析进度: 37/51 - Lucid Bots raises $20M to keep
+2026-03-26 02:03:28,749 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:28,750 - analyzer - ERROR - AI分析失败: Local LLM App by Ente - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:28,751 - analyzer - INFO - 分析进度: 38/51 - Local LLM App by Ente
+2026-03-26 02:03:29,586 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:29,587 - analyzer - ERROR - AI分析失败: With Sift, two ex-SpaceX engineers are bringing th - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:29,587 - analyzer - INFO - 分析进度: 39/51 - With Sift, two ex-SpaceX engin
+2026-03-26 02:03:30,434 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:30,435 - analyzer - ERROR - AI分析失败: Thoughts on Slowing the Fuck Down - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:30,435 - analyzer - INFO - 分析进度: 40/51 - Thoughts on Slowing the Fuck D
+2026-03-26 02:03:31,278 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:31,279 - analyzer - ERROR - AI分析失败: Meta turns to AI to make shopping easier on Instag - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:31,279 - analyzer - INFO - 分析进度: 41/51 - Meta turns to AI to make shopp
+2026-03-26 02:03:32,112 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:32,114 - analyzer - ERROR - AI分析失败: Apple Just Lost Me - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:32,114 - analyzer - INFO - 分析进度: 42/51 - Apple Just Lost Me
+2026-03-26 02:03:32,873 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:32,874 - analyzer - ERROR - AI分析失败: Meta launches new initiative to support entreprene - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:32,874 - analyzer - INFO - 分析进度: 43/51 - Meta launches new initiative t
+2026-03-26 02:03:33,632 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:33,634 - analyzer - ERROR - AI分析失败: Granola raises $125M, hits $1.5B valuation as it e - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:33,634 - analyzer - INFO - 分析进度: 44/51 - Granola raises $125M, hits $1.
+2026-03-26 02:03:34,472 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:34,473 - analyzer - ERROR - AI分析失败: Antimatter has been transported for the first time - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:34,473 - analyzer - INFO - 分析进度: 45/51 - Antimatter has been transporte
+2026-03-26 02:03:35,300 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:35,301 - analyzer - ERROR - AI分析失败: Supreme Court Sides with Cox in Copyright Fight ov - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:35,302 - analyzer - INFO - 分析进度: 46/51 - Supreme Court Sides with Cox i
+2026-03-26 02:03:36,065 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:36,066 - analyzer - ERROR - AI分析失败: Reddit takes on the bots with new ‘human verificat - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:36,066 - analyzer - INFO - 分析进度: 47/51 - Reddit takes on the bots with 
+2026-03-26 02:03:36,902 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:36,903 - analyzer - ERROR - AI分析失败: Slovenian officials blame Israeli firm Black Cube  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:36,904 - analyzer - INFO - 分析进度: 48/51 - Slovenian officials blame Isra
+2026-03-26 02:03:37,666 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:37,668 - analyzer - ERROR - AI分析失败: Jury says Meta knowingly harmed children for profi - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:37,668 - analyzer - INFO - 分析进度: 49/51 - Jury says Meta knowingly harme
+2026-03-26 02:03:38,504 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:38,506 - analyzer - ERROR - AI分析失败: Google launches Lyria 3 Pro music generation model - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:38,511 - analyzer - INFO - 分析进度: 50/51 - Google launches Lyria 3 Pro mu
+2026-03-26 02:03:39,338 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:03:39,339 - analyzer - ERROR - AI分析失败: Bernie Sanders and AOC propose a ban on data cente - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:03:39,339 - analyzer - INFO - 分析进度: 51/51 - Bernie Sanders and AOC propose
+2026-03-26 02:03:39,840 - analyzer - INFO - 分析完成: 51 篇
+2026-03-26 02:03:39,840 - __main__ - INFO - 
+[步骤5] 筛选排序...
+2026-03-26 02:03:39,840 - analyzer - INFO - 筛选结果: 51 -> 0 -> 0
+2026-03-26 02:03:39,840 - __main__ - WARNING - 没有文章通过筛选
+2026-03-26 02:05:30,826 - __main__ - INFO - ==================================================
+2026-03-26 02:05:30,826 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 02:05:30,826 - __main__ - INFO - 时间: 2026-03-26 02:05:30
+2026-03-26 02:05:30,826 - __main__ - INFO - ==================================================
+2026-03-26 02:05:30,826 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 02:05:30,826 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 02:05:30,826 - fetcher - INFO - 开始并发抓取 6 个RSS源
+2026-03-26 02:05:30,826 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 02:05:30,827 - fetcher - INFO - 开始抓取: Hacker News (https://hnrss.org/newest?points=100)
+2026-03-26 02:05:30,827 - fetcher - INFO - 开始抓取: Instrumental (https://www.instrumentalcomms.com/blog/rss.xml)
+2026-03-26 02:05:30,827 - fetcher - INFO - 开始抓取: 布沙伊洞穴 (https://bushaicave.com/feed/)
+2026-03-26 02:05:30,827 - fetcher - INFO - 开始抓取: TechPuts (https://techputs.com/category/news/feed/)
+2026-03-26 02:05:30,827 - fetcher - INFO - 开始抓取: AI News (https://rss.app/feeds/XfSbeuWclE9vCgI5.xml)
+2026-03-26 02:05:30,888 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 02:05:30,889 - fetcher - ERROR - HTTP 404: https://rss.app/feeds/XfSbeuWclE9vCgI5.xml
+2026-03-26 02:05:30,889 - fetcher - ERROR - 抓取失败: AI News
+2026-03-26 02:05:30,969 - fetcher - ERROR - HTTP 403: https://www.instrumentalcomms.com/blog/rss.xml
+2026-03-26 02:05:30,970 - fetcher - ERROR - 抓取失败: Instrumental
+2026-03-26 02:05:31,348 - fetcher - INFO - 抓取完成: 布沙伊洞穴 (10 篇)
+2026-03-26 02:05:31,855 - fetcher - INFO - 抓取完成: TechPuts (10 篇)
+2026-03-26 02:05:32,031 - fetcher - INFO - 提取完整正文: Hacker News (20 篇)
+2026-03-26 02:05:32,055 - fetcher - ERROR - HTTP 403: https://www.latimes.com/business/story/2026-03-25/jury-says-meta-knowingly-harmed-children-for-profit-awarding-landmark-verdict
+2026-03-26 02:05:32,588 - fetcher - ERROR - HTTP 403: https://www.wsj.com/world/europe/spies-lies-and-fake-investors-in-disguise-how-plotters-tried-to-flip-a-european-election-1f42b39a
+2026-03-26 02:05:33,131 - fetcher - ERROR - HTTP 403: https://www.nytimes.com/2026/03/25/us/politics/supreme-court-cox-music-copyright.html
+2026-03-26 02:06:11,500 - fetcher - ERROR - 请求失败 https://tildeweb.nl/~michiel/httpxyz.html: 
+2026-03-26 02:06:34,312 - fetcher - ERROR - 请求失败 https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42922-AR_601-210-000-WEB-1.pdf: Cannot connect to host armypubs.army.mil:443 ssl:default [Temporary failure in name resolution]
+2026-03-26 02:06:41,734 - fetcher - INFO - 抓取完成: Hacker News (20 篇)
+2026-03-26 02:06:41,734 - fetcher - INFO - 总计抓取 60 篇文章
+2026-03-26 02:06:41,734 - __main__ - INFO - 抓取完成: 60 篇文章
+2026-03-26 02:06:41,734 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 02:06:41,770 - __main__ - INFO - 去重后: 51 篇文章
+2026-03-26 02:06:41,770 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 02:06:41,770 - __main__ - INFO - 待处理: 51 篇新文章
+2026-03-26 02:06:41,770 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 02:06:41,782 - analyzer - INFO - AI后端初始化: kimi
+2026-03-26 02:06:41,783 - analyzer - INFO - 开始AI分析 51 篇文章
+2026-03-26 02:06:41,935 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:41,938 - analyzer - ERROR - AI分析失败: Instagram to Alert Parents if Teens Search for Sui - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:41,938 - analyzer - INFO - 分析进度: 1/51 - Instagram to Alert Parents if 
+2026-03-26 02:06:42,781 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:42,782 - analyzer - ERROR - AI分析失败: ChatGPT Uninstalls Surge 295% After OpenAI’s DoD D - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:42,782 - analyzer - INFO - 分析进度: 2/51 - ChatGPT Uninstalls Surge 295% 
+2026-03-26 02:06:43,609 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:43,611 - analyzer - ERROR - AI分析失败: Apple Launches iPhone 17e With Advanced AI Feature - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:43,611 - analyzer - INFO - 分析进度: 3/51 - Apple Launches iPhone 17e With
+2026-03-26 02:06:44,368 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:44,370 - analyzer - ERROR - AI分析失败: Microsoft’s “Project Helix” Revealed as Codename f - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:44,370 - analyzer - INFO - 分析进度: 4/51 - Microsoft’s “Project Helix” Re
+2026-03-26 02:06:45,146 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:45,147 - analyzer - ERROR - AI分析失败: Countries Moving to Ban Social Media for Children  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:45,147 - analyzer - INFO - 分析进度: 5/51 - Countries Moving to Ban Social
+2026-03-26 02:06:45,975 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:45,976 - analyzer - ERROR - AI分析失败: One-Minute Daily AI News 3/15/2026 - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:45,977 - analyzer - INFO - 分析进度: 6/51 - One-Minute Daily AI News 3/15/
+2026-03-26 02:06:46,803 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:46,804 - analyzer - ERROR - AI分析失败: Instagram DMs Will Lose End-to-End Encryption Afte - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:46,804 - analyzer - INFO - 分析进度: 7/51 - Instagram DMs Will Lose End-to
+2026-03-26 02:06:47,632 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:47,633 - analyzer - ERROR - AI分析失败: The Dictionary Sues OpenAI Over AI Training Data - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:47,633 - analyzer - INFO - 分析进度: 8/51 - The Dictionary Sues OpenAI Ove
+2026-03-26 02:06:48,394 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:48,394 - analyzer - ERROR - AI分析失败: Facebook Pays Creators to Attract Them From TikTok - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:48,394 - analyzer - INFO - 分析进度: 9/51 - Facebook Pays Creators to Attr
+2026-03-26 02:06:49,219 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:49,220 - analyzer - ERROR - AI分析失败: Experimental AI agent breaks out of test environme - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:49,220 - analyzer - INFO - 分析进度: 10/51 - Experimental AI agent breaks o
+2026-03-26 02:06:49,986 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:49,987 - analyzer - ERROR - AI分析失败: Elon Musk unveils $25 billion Terafab chip project - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:49,993 - analyzer - INFO - 分析进度: 11/51 - Elon Musk unveils $25 billion 
+2026-03-26 02:06:50,851 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:50,852 - analyzer - ERROR - AI分析失败: Doss raises $55M for AI inventory management that  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:50,853 - analyzer - INFO - 分析进度: 12/51 - Doss raises $55M for AI invent
+2026-03-26 02:06:51,697 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:51,698 - analyzer - ERROR - AI分析失败: Talat’s AI meeting notes stay on your machine, not - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:51,698 - analyzer - INFO - 分析进度: 13/51 - Talat’s AI meeting notes stay 
+2026-03-26 02:06:52,580 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:52,581 - analyzer - ERROR - AI分析失败: OpenAI adds open source tools to help developers b - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:52,581 - analyzer - INFO - 分析进度: 14/51 - OpenAI adds open source tools 
+2026-03-26 02:06:53,422 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:53,423 - analyzer - ERROR - AI分析失败: Google TV’s new Gemini features keep fans updated  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:53,423 - analyzer - INFO - 分析进度: 15/51 - Google TV’s new Gemini feature
+2026-03-26 02:06:54,282 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:54,284 - analyzer - ERROR - AI分析失败: OpenAI’s plans to make ChatGPT more like Amazon ar - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:54,284 - analyzer - INFO - 分析进度: 16/51 - OpenAI’s plans to make ChatGPT
+2026-03-26 02:06:55,144 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:55,146 - analyzer - ERROR - AI分析失败: Arm is releasing the first in-house chip in its 35 - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:55,146 - analyzer - INFO - 分析进度: 17/51 - Arm is releasing the first in-
+2026-03-26 02:06:55,913 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:55,915 - analyzer - ERROR - AI分析失败: Databricks bought two startups to underpin its new - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:55,915 - analyzer - INFO - 分析进度: 18/51 - Databricks bought two startups
+2026-03-26 02:06:56,753 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:56,754 - analyzer - ERROR - AI分析失败: Spotify tests new tool to stop AI slop from being  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:56,755 - analyzer - INFO - 分析进度: 19/51 - Spotify tests new tool to stop
+2026-03-26 02:06:57,588 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:57,590 - analyzer - ERROR - AI分析失败: Anthropic hands Claude Code more control, but keep - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:57,590 - analyzer - INFO - 分析进度: 20/51 - Anthropic hands Claude Code mo
+2026-03-26 02:06:58,356 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:58,358 - analyzer - ERROR - AI分析失败: Disney Exits OpenAI Deal After AI Giant Shutters S - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:58,358 - analyzer - INFO - 分析进度: 21/51 - Disney Exits OpenAI Deal After
+2026-03-26 02:06:59,128 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:59,129 - analyzer - ERROR - AI分析失败: I wanted to build vertical SaaS for pest control,  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:59,129 - analyzer - INFO - 分析进度: 22/51 - I wanted to build vertical Saa
+2026-03-26 02:06:59,984 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:06:59,986 - analyzer - ERROR - AI分析失败: Jury finds Meta liable in case over child sexual e - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:06:59,986 - analyzer - INFO - 分析进度: 23/51 - Jury finds Meta liable in case
+2026-03-26 02:07:00,827 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:00,829 - analyzer - ERROR - AI分析失败: Kentucky woman rejects $26M offer to turn her farm - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:00,830 - analyzer - INFO - 分析进度: 24/51 - Kentucky woman rejects $26M of
+2026-03-26 02:07:01,683 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:01,684 - analyzer - ERROR - AI分析失败: A Compiler Writing Journey - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:01,684 - analyzer - INFO - 分析进度: 25/51 - A Compiler Writing Journey
+2026-03-26 02:07:02,453 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:02,455 - analyzer - ERROR - AI分析失败: OpenAI’s Sora was the creepiest app on your phone  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:02,455 - analyzer - INFO - 分析进度: 26/51 - OpenAI’s Sora was the creepies
+2026-03-26 02:07:03,280 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:03,281 - analyzer - ERROR - AI分析失败: Flighty Airports - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:03,281 - analyzer - INFO - 分析进度: 27/51 - Flighty Airports
+2026-03-26 02:07:04,104 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:04,106 - analyzer - ERROR - AI分析失败: Data centers are transitioning from AC to DC - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:04,106 - analyzer - INFO - 分析进度: 28/51 - Data centers are transitioning
+2026-03-26 02:07:04,948 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:04,949 - analyzer - ERROR - AI分析失败: With $3.5B in fresh capital, Kleiner Perkins is go - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:04,949 - analyzer - INFO - 分析进度: 29/51 - With $3.5B in fresh capital, K
+2026-03-26 02:07:05,815 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:05,816 - analyzer - ERROR - AI分析失败: VitruvianOS – Desktop Linux Inspired by the BeOS - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:05,817 - analyzer - INFO - 分析进度: 30/51 - VitruvianOS – Desktop Linux In
+2026-03-26 02:07:06,573 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:06,573 - analyzer - ERROR - AI分析失败: Regular army and reserve components enlistment pro - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:06,573 - analyzer - INFO - 分析进度: 31/51 - Regular army and reserve compo
+2026-03-26 02:07:07,405 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:07,407 - analyzer - ERROR - AI分析失败: Miscellanea: The War in Iran - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:07,407 - analyzer - INFO - 分析进度: 32/51 - Miscellanea: The War in Iran
+2026-03-26 02:07:08,238 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:08,240 - analyzer - ERROR - AI分析失败: TurboQuant: Redefining AI efficiency with extreme  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:08,240 - analyzer - INFO - 分析进度: 33/51 - TurboQuant: Redefining AI effi
+2026-03-26 02:07:09,068 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:09,069 - analyzer - ERROR - AI分析失败: Why I forked httpx - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:09,069 - analyzer - INFO - 分析进度: 34/51 - Why I forked httpx
+2026-03-26 02:07:09,689 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:09,690 - analyzer - ERROR - AI分析失败: Meta told to pay $375M for misleading users over c - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:09,690 - analyzer - INFO - 分析进度: 35/51 - Meta told to pay $375M for mis
+2026-03-26 02:07:10,536 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:10,538 - analyzer - ERROR - AI分析失败: I tried to prove I'm not AI. My aunt wasn't convin - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:10,538 - analyzer - INFO - 分析进度: 36/51 - I tried to prove I'm not AI. M
+2026-03-26 02:07:11,294 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:11,296 - analyzer - ERROR - AI分析失败: Lucid Bots raises $20M to keep up with demand for  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:11,296 - analyzer - INFO - 分析进度: 37/51 - Lucid Bots raises $20M to keep
+2026-03-26 02:07:12,128 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:12,130 - analyzer - ERROR - AI分析失败: Local LLM App by Ente - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:12,130 - analyzer - INFO - 分析进度: 38/51 - Local LLM App by Ente
+2026-03-26 02:07:12,911 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:12,913 - analyzer - ERROR - AI分析失败: With Sift, two ex-SpaceX engineers are bringing th - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:12,913 - analyzer - INFO - 分析进度: 39/51 - With Sift, two ex-SpaceX engin
+2026-03-26 02:07:13,686 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:13,687 - analyzer - ERROR - AI分析失败: Thoughts on Slowing the Fuck Down - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:13,687 - analyzer - INFO - 分析进度: 40/51 - Thoughts on Slowing the Fuck D
+2026-03-26 02:07:14,461 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:14,463 - analyzer - ERROR - AI分析失败: Meta turns to AI to make shopping easier on Instag - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:14,463 - analyzer - INFO - 分析进度: 41/51 - Meta turns to AI to make shopp
+2026-03-26 02:07:15,306 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:15,308 - analyzer - ERROR - AI分析失败: Apple Just Lost Me - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:15,308 - analyzer - INFO - 分析进度: 42/51 - Apple Just Lost Me
+2026-03-26 02:07:16,149 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:16,150 - analyzer - ERROR - AI分析失败: Meta launches new initiative to support entreprene - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:16,151 - analyzer - INFO - 分析进度: 43/51 - Meta launches new initiative t
+2026-03-26 02:07:17,014 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:17,015 - analyzer - ERROR - AI分析失败: Granola raises $125M, hits $1.5B valuation as it e - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:17,015 - analyzer - INFO - 分析进度: 44/51 - Granola raises $125M, hits $1.
+2026-03-26 02:07:17,854 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:17,855 - analyzer - ERROR - AI分析失败: Antimatter has been transported for the first time - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:17,856 - analyzer - INFO - 分析进度: 45/51 - Antimatter has been transporte
+2026-03-26 02:07:18,688 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:18,690 - analyzer - ERROR - AI分析失败: Supreme Court Sides with Cox in Copyright Fight ov - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:18,690 - analyzer - INFO - 分析进度: 46/51 - Supreme Court Sides with Cox i
+2026-03-26 02:07:19,462 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:19,463 - analyzer - ERROR - AI分析失败: Reddit takes on the bots with new ‘human verificat - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:19,463 - analyzer - INFO - 分析进度: 47/51 - Reddit takes on the bots with 
+2026-03-26 02:07:20,227 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:20,228 - analyzer - ERROR - AI分析失败: Slovenian officials blame Israeli firm Black Cube  - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:20,233 - analyzer - INFO - 分析进度: 48/51 - Slovenian officials blame Isra
+2026-03-26 02:07:20,860 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:20,861 - analyzer - ERROR - AI分析失败: Jury says Meta knowingly harmed children for profi - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:20,861 - analyzer - INFO - 分析进度: 49/51 - Jury says Meta knowingly harme
+2026-03-26 02:07:21,694 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:21,696 - analyzer - ERROR - AI分析失败: Google launches Lyria 3 Pro music generation model - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:21,696 - analyzer - INFO - 分析进度: 50/51 - Google launches Lyria 3 Pro mu
+2026-03-26 02:07:22,479 - httpx - INFO - HTTP Request: POST https://api.kimi.com/coding/api/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 02:07:22,480 - analyzer - ERROR - AI分析失败: Bernie Sanders and AOC propose a ban on data cente - Error code: 404 - {'error': {'message': 'The requested resource was not found', 'type': 'resource_not_found_error'}}
+2026-03-26 02:07:22,480 - analyzer - INFO - 分析进度: 51/51 - Bernie Sanders and AOC propose
+2026-03-26 02:07:22,981 - analyzer - INFO - 分析完成: 51 篇
+2026-03-26 02:07:22,981 - __main__ - INFO - 
+[步骤5] 筛选排序...
+2026-03-26 02:07:22,981 - analyzer - INFO - 筛选结果: 51 -> 0 -> 0
+2026-03-26 02:07:22,981 - __main__ - WARNING - 没有文章通过筛选
+2026-03-26 02:16:47,815 - __main__ - INFO - ==================================================
+2026-03-26 02:16:47,815 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 02:16:47,815 - __main__ - INFO - 时间: 2026-03-26 02:16:47
+2026-03-26 02:16:47,815 - __main__ - INFO - ==================================================
+2026-03-26 02:16:47,815 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 02:16:47,815 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 02:16:47,815 - fetcher - INFO - 开始并发抓取 6 个RSS源
+2026-03-26 02:16:47,815 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 02:16:47,816 - fetcher - INFO - 开始抓取: Hacker News (https://hnrss.org/newest?points=100)
+2026-03-26 02:16:47,816 - fetcher - INFO - 开始抓取: Instrumental (https://www.instrumentalcomms.com/blog/rss.xml)
+2026-03-26 02:16:47,816 - fetcher - INFO - 开始抓取: 布沙伊洞穴 (https://bushaicave.com/feed/)
+2026-03-26 02:16:47,816 - fetcher - INFO - 开始抓取: TechPuts (https://techputs.com/category/news/feed/)
+2026-03-26 02:16:47,816 - fetcher - INFO - 开始抓取: AI News (https://rss.app/feeds/XfSbeuWclE9vCgI5.xml)
+2026-03-26 02:16:47,878 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 02:16:47,878 - fetcher - ERROR - HTTP 404: https://rss.app/feeds/XfSbeuWclE9vCgI5.xml
+2026-03-26 02:16:47,878 - fetcher - ERROR - 抓取失败: AI News
+2026-03-26 02:16:47,981 - fetcher - ERROR - HTTP 403: https://www.instrumentalcomms.com/blog/rss.xml
+2026-03-26 02:16:47,981 - fetcher - ERROR - 抓取失败: Instrumental
+2026-03-26 02:16:48,028 - fetcher - INFO - 抓取完成: 布沙伊洞穴 (10 篇)
+2026-03-26 02:16:48,804 - fetcher - INFO - 抓取完成: TechPuts (10 篇)
+2026-03-26 02:16:51,495 - fetcher - INFO - 提取完整正文: Hacker News (20 篇)
+2026-03-26 02:16:51,520 - fetcher - ERROR - HTTP 403: https://www.latimes.com/business/story/2026-03-25/jury-says-meta-knowingly-harmed-children-for-profit-awarding-landmark-verdict
+2026-03-26 02:16:52,054 - fetcher - ERROR - HTTP 403: https://www.wsj.com/world/europe/spies-lies-and-fake-investors-in-disguise-how-plotters-tried-to-flip-a-european-election-1f42b39a
+2026-03-26 02:16:52,592 - fetcher - ERROR - HTTP 403: https://www.nytimes.com/2026/03/25/us/politics/supreme-court-cox-music-copyright.html
+2026-03-26 02:17:30,472 - fetcher - ERROR - 请求失败 https://tildeweb.nl/~michiel/httpxyz.html: 
+2026-03-26 02:17:53,557 - fetcher - ERROR - 请求失败 https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42922-AR_601-210-000-WEB-1.pdf: Cannot connect to host armypubs.army.mil:443 ssl:default [Temporary failure in name resolution]
+2026-03-26 02:18:08,276 - fetcher - INFO - 抓取完成: Hacker News (20 篇)
+2026-03-26 02:18:08,276 - fetcher - INFO - 总计抓取 60 篇文章
+2026-03-26 02:18:08,276 - __main__ - INFO - 抓取完成: 60 篇文章
+2026-03-26 02:18:08,276 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 02:18:08,314 - __main__ - INFO - 去重后: 51 篇文章
+2026-03-26 02:18:08,314 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 02:18:08,314 - __main__ - INFO - 待处理: 51 篇新文章
+2026-03-26 02:18:08,314 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 02:18:08,327 - analyzer - INFO - AI后端初始化: kimi
+2026-03-26 02:18:08,327 - analyzer - INFO - 开始AI分析 51 篇文章
+2026-03-26 02:18:10,063 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:10,066 - analyzer - ERROR - AI分析失败: Instagram to Alert Parents if Teens Search for Sui - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:10,066 - analyzer - INFO - 分析进度: 1/51 - Instagram to Alert Parents if 
+2026-03-26 02:18:10,800 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:10,801 - analyzer - ERROR - AI分析失败: ChatGPT Uninstalls Surge 295% After OpenAI’s DoD D - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:10,801 - analyzer - INFO - 分析进度: 2/51 - ChatGPT Uninstalls Surge 295% 
+2026-03-26 02:18:11,794 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:11,796 - analyzer - ERROR - AI分析失败: Apple Launches iPhone 17e With Advanced AI Feature - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:11,796 - analyzer - INFO - 分析进度: 3/51 - Apple Launches iPhone 17e With
+2026-03-26 02:18:12,628 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:12,630 - analyzer - ERROR - AI分析失败: Microsoft’s “Project Helix” Revealed as Codename f - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:12,630 - analyzer - INFO - 分析进度: 4/51 - Microsoft’s “Project Helix” Re
+2026-03-26 02:18:13,418 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:13,419 - analyzer - ERROR - AI分析失败: Countries Moving to Ban Social Media for Children  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:13,420 - analyzer - INFO - 分析进度: 5/51 - Countries Moving to Ban Social
+2026-03-26 02:18:14,248 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:14,249 - analyzer - ERROR - AI分析失败: One-Minute Daily AI News 3/15/2026 - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:14,249 - analyzer - INFO - 分析进度: 6/51 - One-Minute Daily AI News 3/15/
+2026-03-26 02:18:15,530 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:15,532 - analyzer - ERROR - AI分析失败: Instagram DMs Will Lose End-to-End Encryption Afte - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:15,532 - analyzer - INFO - 分析进度: 7/51 - Instagram DMs Will Lose End-to
+2026-03-26 02:18:16,386 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:16,387 - analyzer - ERROR - AI分析失败: The Dictionary Sues OpenAI Over AI Training Data - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:16,387 - analyzer - INFO - 分析进度: 8/51 - The Dictionary Sues OpenAI Ove
+2026-03-26 02:18:17,306 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:17,307 - analyzer - ERROR - AI分析失败: Facebook Pays Creators to Attract Them From TikTok - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:17,307 - analyzer - INFO - 分析进度: 9/51 - Facebook Pays Creators to Attr
+2026-03-26 02:18:18,058 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:18,060 - analyzer - ERROR - AI分析失败: Experimental AI agent breaks out of test environme - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:18,060 - analyzer - INFO - 分析进度: 10/51 - Experimental AI agent breaks o
+2026-03-26 02:18:18,808 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:18,809 - analyzer - ERROR - AI分析失败: Elon Musk unveils $25 billion Terafab chip project - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:18,810 - analyzer - INFO - 分析进度: 11/51 - Elon Musk unveils $25 billion 
+2026-03-26 02:18:19,618 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:19,619 - analyzer - ERROR - AI分析失败: Doss raises $55M for AI inventory management that  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:19,620 - analyzer - INFO - 分析进度: 12/51 - Doss raises $55M for AI invent
+2026-03-26 02:18:21,062 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:21,063 - analyzer - ERROR - AI分析失败: Talat’s AI meeting notes stay on your machine, not - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:21,064 - analyzer - INFO - 分析进度: 13/51 - Talat’s AI meeting notes stay 
+2026-03-26 02:18:21,831 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:21,832 - analyzer - ERROR - AI分析失败: OpenAI adds open source tools to help developers b - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:21,832 - analyzer - INFO - 分析进度: 14/51 - OpenAI adds open source tools 
+2026-03-26 02:18:22,612 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:22,613 - analyzer - ERROR - AI分析失败: Google TV’s new Gemini features keep fans updated  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:22,613 - analyzer - INFO - 分析进度: 15/51 - Google TV’s new Gemini feature
+2026-03-26 02:18:23,439 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:23,440 - analyzer - ERROR - AI分析失败: OpenAI’s plans to make ChatGPT more like Amazon ar - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:23,440 - analyzer - INFO - 分析进度: 16/51 - OpenAI’s plans to make ChatGPT
+2026-03-26 02:18:24,234 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:24,236 - analyzer - ERROR - AI分析失败: Arm is releasing the first in-house chip in its 35 - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:24,236 - analyzer - INFO - 分析进度: 17/51 - Arm is releasing the first in-
+2026-03-26 02:18:25,878 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:25,879 - analyzer - ERROR - AI分析失败: Databricks bought two startups to underpin its new - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:25,879 - analyzer - INFO - 分析进度: 18/51 - Databricks bought two startups
+2026-03-26 02:18:27,254 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:27,256 - analyzer - ERROR - AI分析失败: Spotify tests new tool to stop AI slop from being  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:27,256 - analyzer - INFO - 分析进度: 19/51 - Spotify tests new tool to stop
+2026-03-26 02:18:27,989 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:27,990 - analyzer - ERROR - AI分析失败: Anthropic hands Claude Code more control, but keep - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:27,991 - analyzer - INFO - 分析进度: 20/51 - Anthropic hands Claude Code mo
+2026-03-26 02:18:29,874 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:29,875 - analyzer - ERROR - AI分析失败: Disney Exits OpenAI Deal After AI Giant Shutters S - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:29,876 - analyzer - INFO - 分析进度: 21/51 - Disney Exits OpenAI Deal After
+2026-03-26 02:18:30,624 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:30,625 - analyzer - ERROR - AI分析失败: I wanted to build vertical SaaS for pest control,  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:30,626 - analyzer - INFO - 分析进度: 22/51 - I wanted to build vertical Saa
+2026-03-26 02:18:32,458 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:32,459 - analyzer - ERROR - AI分析失败: Jury finds Meta liable in case over child sexual e - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:32,460 - analyzer - INFO - 分析进度: 23/51 - Jury finds Meta liable in case
+2026-03-26 02:18:33,912 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:33,913 - analyzer - ERROR - AI分析失败: Kentucky woman rejects $26M offer to turn her farm - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:33,914 - analyzer - INFO - 分析进度: 24/51 - Kentucky woman rejects $26M of
+2026-03-26 02:18:34,706 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:34,708 - analyzer - ERROR - AI分析失败: A Compiler Writing Journey - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:34,708 - analyzer - INFO - 分析进度: 25/51 - A Compiler Writing Journey
+2026-03-26 02:18:35,496 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:35,498 - analyzer - ERROR - AI分析失败: OpenAI’s Sora was the creepiest app on your phone  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:35,498 - analyzer - INFO - 分析进度: 26/51 - OpenAI’s Sora was the creepies
+2026-03-26 02:18:36,294 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:36,296 - analyzer - ERROR - AI分析失败: Flighty Airports - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:36,296 - analyzer - INFO - 分析进度: 27/51 - Flighty Airports
+2026-03-26 02:18:37,108 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:37,108 - analyzer - ERROR - AI分析失败: Data centers are transitioning from AC to DC - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:37,108 - analyzer - INFO - 分析进度: 28/51 - Data centers are transitioning
+2026-03-26 02:18:37,996 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:37,997 - analyzer - ERROR - AI分析失败: With $3.5B in fresh capital, Kleiner Perkins is go - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:37,997 - analyzer - INFO - 分析进度: 29/51 - With $3.5B in fresh capital, K
+2026-03-26 02:18:38,864 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:38,865 - analyzer - ERROR - AI分析失败: VitruvianOS – Desktop Linux Inspired by the BeOS - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:38,865 - analyzer - INFO - 分析进度: 30/51 - VitruvianOS – Desktop Linux In
+2026-03-26 02:18:40,660 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:40,662 - analyzer - ERROR - AI分析失败: Regular army and reserve components enlistment pro - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:40,662 - analyzer - INFO - 分析进度: 31/51 - Regular army and reserve compo
+2026-03-26 02:18:41,420 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:41,421 - analyzer - ERROR - AI分析失败: Miscellanea: The War in Iran - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:41,422 - analyzer - INFO - 分析进度: 32/51 - Miscellanea: The War in Iran
+2026-03-26 02:18:42,210 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:42,211 - analyzer - ERROR - AI分析失败: TurboQuant: Redefining AI efficiency with extreme  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:42,212 - analyzer - INFO - 分析进度: 33/51 - TurboQuant: Redefining AI effi
+2026-03-26 02:18:43,016 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:43,018 - analyzer - ERROR - AI分析失败: Why I forked httpx - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:43,018 - analyzer - INFO - 分析进度: 34/51 - Why I forked httpx
+2026-03-26 02:18:43,881 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:43,882 - analyzer - ERROR - AI分析失败: Meta told to pay $375M for misleading users over c - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:43,882 - analyzer - INFO - 分析进度: 35/51 - Meta told to pay $375M for mis
+2026-03-26 02:18:44,692 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:44,693 - analyzer - ERROR - AI分析失败: I tried to prove I'm not AI. My aunt wasn't convin - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:44,693 - analyzer - INFO - 分析进度: 36/51 - I tried to prove I'm not AI. M
+2026-03-26 02:18:45,556 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:45,558 - analyzer - ERROR - AI分析失败: Lucid Bots raises $20M to keep up with demand for  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:45,558 - analyzer - INFO - 分析进度: 37/51 - Lucid Bots raises $20M to keep
+2026-03-26 02:18:46,436 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:46,438 - analyzer - ERROR - AI分析失败: Local LLM App by Ente - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:46,438 - analyzer - INFO - 分析进度: 38/51 - Local LLM App by Ente
+2026-03-26 02:18:47,188 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:47,190 - analyzer - ERROR - AI分析失败: With Sift, two ex-SpaceX engineers are bringing th - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:47,190 - analyzer - INFO - 分析进度: 39/51 - With Sift, two ex-SpaceX engin
+2026-03-26 02:18:47,972 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:47,973 - analyzer - ERROR - AI分析失败: Thoughts on Slowing the Fuck Down - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:47,974 - analyzer - INFO - 分析进度: 40/51 - Thoughts on Slowing the Fuck D
+2026-03-26 02:18:49,262 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:49,263 - analyzer - ERROR - AI分析失败: Meta turns to AI to make shopping easier on Instag - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:49,263 - analyzer - INFO - 分析进度: 41/51 - Meta turns to AI to make shopp
+2026-03-26 02:18:50,452 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:50,453 - analyzer - ERROR - AI分析失败: Apple Just Lost Me - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:50,454 - analyzer - INFO - 分析进度: 42/51 - Apple Just Lost Me
+2026-03-26 02:18:51,174 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:51,175 - analyzer - ERROR - AI分析失败: Meta launches new initiative to support entreprene - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:51,175 - analyzer - INFO - 分析进度: 43/51 - Meta launches new initiative t
+2026-03-26 02:18:51,959 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:51,960 - analyzer - ERROR - AI分析失败: Granola raises $125M, hits $1.5B valuation as it e - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:51,960 - analyzer - INFO - 分析进度: 44/51 - Granola raises $125M, hits $1.
+2026-03-26 02:18:52,815 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:52,816 - analyzer - ERROR - AI分析失败: Antimatter has been transported for the first time - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:52,816 - analyzer - INFO - 分析进度: 45/51 - Antimatter has been transporte
+2026-03-26 02:18:53,678 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:53,679 - analyzer - ERROR - AI分析失败: Supreme Court Sides with Cox in Copyright Fight ov - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:53,679 - analyzer - INFO - 分析进度: 46/51 - Supreme Court Sides with Cox i
+2026-03-26 02:18:54,484 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:54,485 - analyzer - ERROR - AI分析失败: Reddit takes on the bots with new ‘human verificat - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:54,485 - analyzer - INFO - 分析进度: 47/51 - Reddit takes on the bots with 
+2026-03-26 02:18:55,320 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:55,321 - analyzer - ERROR - AI分析失败: Slovenian officials blame Israeli firm Black Cube  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:55,321 - analyzer - INFO - 分析进度: 48/51 - Slovenian officials blame Isra
+2026-03-26 02:18:56,140 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:56,141 - analyzer - ERROR - AI分析失败: Jury says Meta knowingly harmed children for profi - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:56,142 - analyzer - INFO - 分析进度: 49/51 - Jury says Meta knowingly harme
+2026-03-26 02:18:56,990 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:56,992 - analyzer - ERROR - AI分析失败: Google launches Lyria 3 Pro music generation model - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:56,992 - analyzer - INFO - 分析进度: 50/51 - Google launches Lyria 3 Pro mu
+2026-03-26 02:18:57,842 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 02:18:57,844 - analyzer - ERROR - AI分析失败: Bernie Sanders and AOC propose a ban on data cente - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 02:18:57,844 - analyzer - INFO - 分析进度: 51/51 - Bernie Sanders and AOC propose
+2026-03-26 02:18:58,345 - analyzer - INFO - 分析完成: 51 篇
+2026-03-26 02:18:58,345 - __main__ - INFO - 
+[步骤5] 筛选排序...
+2026-03-26 02:18:58,345 - analyzer - INFO - 筛选结果: 51 -> 0 -> 0
+2026-03-26 02:18:58,345 - __main__ - WARNING - 没有文章通过筛选
+2026-03-26 02:21:34,425 - __main__ - INFO - ==================================================
+2026-03-26 02:21:34,425 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 02:21:34,425 - __main__ - INFO - 时间: 2026-03-26 02:21:34
+2026-03-26 02:21:34,425 - __main__ - INFO - ==================================================
+2026-03-26 02:21:34,425 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 02:21:34,425 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 02:21:34,425 - fetcher - INFO - 开始并发抓取 6 个RSS源
+2026-03-26 02:21:34,425 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 02:21:34,426 - fetcher - INFO - 开始抓取: Hacker News (https://hnrss.org/newest?points=100)
+2026-03-26 02:21:34,426 - fetcher - INFO - 开始抓取: Instrumental (https://www.instrumentalcomms.com/blog/rss.xml)
+2026-03-26 02:21:34,426 - fetcher - INFO - 开始抓取: 布沙伊洞穴 (https://bushaicave.com/feed/)
+2026-03-26 02:21:34,426 - fetcher - INFO - 开始抓取: TechPuts (https://techputs.com/category/news/feed/)
+2026-03-26 02:21:34,426 - fetcher - INFO - 开始抓取: AI News (https://rss.app/feeds/XfSbeuWclE9vCgI5.xml)
+2026-03-26 02:21:35,199 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 02:21:35,610 - fetcher - ERROR - HTTP 404: https://rss.app/feeds/XfSbeuWclE9vCgI5.xml
+2026-03-26 02:21:35,610 - fetcher - ERROR - 抓取失败: AI News
+2026-03-26 02:21:35,810 - fetcher - INFO - 抓取完成: 布沙伊洞穴 (10 篇)
+2026-03-26 02:21:35,890 - fetcher - ERROR - HTTP 403: https://www.instrumentalcomms.com/blog/rss.xml
+2026-03-26 02:21:35,890 - fetcher - ERROR - 抓取失败: Instrumental
+2026-03-26 02:21:36,185 - fetcher - INFO - 抓取完成: TechPuts (10 篇)
+2026-03-26 02:21:36,346 - fetcher - INFO - 提取完整正文: Hacker News (20 篇)
+2026-03-26 02:21:37,041 - fetcher - ERROR - HTTP 403: https://www.latimes.com/business/story/2026-03-25/jury-says-meta-knowingly-harmed-children-for-profit-awarding-landmark-verdict
+2026-03-26 02:21:38,283 - fetcher - ERROR - HTTP 403: https://www.wsj.com/world/europe/spies-lies-and-fake-investors-in-disguise-how-plotters-tried-to-flip-a-european-election-1f42b39a
+2026-03-26 02:21:40,227 - fetcher - ERROR - HTTP 403: https://www.nytimes.com/2026/03/25/us/politics/supreme-court-cox-music-copyright.html
+2026-03-26 02:22:23,880 - fetcher - ERROR - 请求失败 https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42922-AR_601-210-000-WEB-1.pdf: Cannot connect to host armypubs.army.mil:443 ssl:default [Temporary failure in name resolution]
+2026-03-26 02:22:40,387 - fetcher - INFO - 抓取完成: Hacker News (20 篇)
+2026-03-26 02:22:40,387 - fetcher - INFO - 总计抓取 60 篇文章
+2026-03-26 02:22:40,387 - __main__ - INFO - 抓取完成: 60 篇文章
+2026-03-26 02:22:40,387 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 02:22:40,433 - __main__ - INFO - 去重后: 51 篇文章
+2026-03-26 02:22:40,433 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 02:22:40,433 - __main__ - INFO - 待处理: 51 篇新文章
+2026-03-26 02:22:40,433 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 02:22:40,433 - analyzer - INFO - AI后端初始化: gemini
+2026-03-26 02:22:40,433 - analyzer - INFO - 开始AI分析 51 篇文章
+2026-03-26 02:22:41,527 - analyzer - ERROR - AI分析失败: Instagram to Alert Parents if Teens Search for Sui - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:41,527 - analyzer - INFO - 分析进度: 1/51 - Instagram to Alert Parents if 
+2026-03-26 02:22:42,314 - analyzer - ERROR - AI分析失败: ChatGPT Uninstalls Surge 295% After OpenAI’s DoD D - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:42,314 - analyzer - INFO - 分析进度: 2/51 - ChatGPT Uninstalls Surge 295% 
+2026-03-26 02:22:43,094 - analyzer - ERROR - AI分析失败: Apple Launches iPhone 17e With Advanced AI Feature - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:43,094 - analyzer - INFO - 分析进度: 3/51 - Apple Launches iPhone 17e With
+2026-03-26 02:22:43,873 - analyzer - ERROR - AI分析失败: Microsoft’s “Project Helix” Revealed as Codename f - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:43,873 - analyzer - INFO - 分析进度: 4/51 - Microsoft’s “Project Helix” Re
+2026-03-26 02:22:44,654 - analyzer - ERROR - AI分析失败: Countries Moving to Ban Social Media for Children  - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:44,655 - analyzer - INFO - 分析进度: 5/51 - Countries Moving to Ban Social
+2026-03-26 02:22:45,430 - analyzer - ERROR - AI分析失败: One-Minute Daily AI News 3/15/2026 - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:45,430 - analyzer - INFO - 分析进度: 6/51 - One-Minute Daily AI News 3/15/
+2026-03-26 02:22:46,214 - analyzer - ERROR - AI分析失败: Instagram DMs Will Lose End-to-End Encryption Afte - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:46,214 - analyzer - INFO - 分析进度: 7/51 - Instagram DMs Will Lose End-to
+2026-03-26 02:22:46,995 - analyzer - ERROR - AI分析失败: The Dictionary Sues OpenAI Over AI Training Data - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:46,995 - analyzer - INFO - 分析进度: 8/51 - The Dictionary Sues OpenAI Ove
+2026-03-26 02:22:47,775 - analyzer - ERROR - AI分析失败: Facebook Pays Creators to Attract Them From TikTok - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:47,775 - analyzer - INFO - 分析进度: 9/51 - Facebook Pays Creators to Attr
+2026-03-26 02:22:48,558 - analyzer - ERROR - AI分析失败: Experimental AI agent breaks out of test environme - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:48,558 - analyzer - INFO - 分析进度: 10/51 - Experimental AI agent breaks o
+2026-03-26 02:22:49,333 - analyzer - ERROR - AI分析失败: Elon Musk unveils $25 billion Terafab chip project - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:49,333 - analyzer - INFO - 分析进度: 11/51 - Elon Musk unveils $25 billion 
+2026-03-26 02:22:50,099 - analyzer - ERROR - AI分析失败: Doss raises $55M for AI inventory management that  - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:50,099 - analyzer - INFO - 分析进度: 12/51 - Doss raises $55M for AI invent
+2026-03-26 02:22:50,869 - analyzer - ERROR - AI分析失败: Talat’s AI meeting notes stay on your machine, not - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:50,870 - analyzer - INFO - 分析进度: 13/51 - Talat’s AI meeting notes stay 
+2026-03-26 02:22:51,638 - analyzer - ERROR - AI分析失败: OpenAI adds open source tools to help developers b - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:51,638 - analyzer - INFO - 分析进度: 14/51 - OpenAI adds open source tools 
+2026-03-26 02:22:52,403 - analyzer - ERROR - AI分析失败: Google TV’s new Gemini features keep fans updated  - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:52,403 - analyzer - INFO - 分析进度: 15/51 - Google TV’s new Gemini feature
+2026-03-26 02:22:53,171 - analyzer - ERROR - AI分析失败: OpenAI’s plans to make ChatGPT more like Amazon ar - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:53,171 - analyzer - INFO - 分析进度: 16/51 - OpenAI’s plans to make ChatGPT
+2026-03-26 02:22:53,939 - analyzer - ERROR - AI分析失败: Arm is releasing the first in-house chip in its 35 - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:53,940 - analyzer - INFO - 分析进度: 17/51 - Arm is releasing the first in-
+2026-03-26 02:22:54,725 - analyzer - ERROR - AI分析失败: Databricks bought two startups to underpin its new - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:54,725 - analyzer - INFO - 分析进度: 18/51 - Databricks bought two startups
+2026-03-26 02:22:55,495 - analyzer - ERROR - AI分析失败: Spotify tests new tool to stop AI slop from being  - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:55,496 - analyzer - INFO - 分析进度: 19/51 - Spotify tests new tool to stop
+2026-03-26 02:22:56,270 - analyzer - ERROR - AI分析失败: Anthropic hands Claude Code more control, but keep - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:56,271 - analyzer - INFO - 分析进度: 20/51 - Anthropic hands Claude Code mo
+2026-03-26 02:22:57,053 - analyzer - ERROR - AI分析失败: Disney Exits OpenAI Deal After AI Giant Shutters S - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:57,053 - analyzer - INFO - 分析进度: 21/51 - Disney Exits OpenAI Deal After
+2026-03-26 02:22:57,829 - analyzer - ERROR - AI分析失败: I wanted to build vertical SaaS for pest control,  - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:57,830 - analyzer - INFO - 分析进度: 22/51 - I wanted to build vertical Saa
+2026-03-26 02:22:58,606 - analyzer - ERROR - AI分析失败: Jury finds Meta liable in case over child sexual e - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:58,606 - analyzer - INFO - 分析进度: 23/51 - Jury finds Meta liable in case
+2026-03-26 02:22:59,380 - analyzer - ERROR - AI分析失败: Kentucky woman rejects $26M offer to turn her farm - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:22:59,381 - analyzer - INFO - 分析进度: 24/51 - Kentucky woman rejects $26M of
+2026-03-26 02:23:00,159 - analyzer - ERROR - AI分析失败: A Compiler Writing Journey - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:00,159 - analyzer - INFO - 分析进度: 25/51 - A Compiler Writing Journey
+2026-03-26 02:23:00,931 - analyzer - ERROR - AI分析失败: OpenAI’s Sora was the creepiest app on your phone  - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:00,931 - analyzer - INFO - 分析进度: 26/51 - OpenAI’s Sora was the creepies
+2026-03-26 02:23:01,699 - analyzer - ERROR - AI分析失败: Flighty Airports - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:01,700 - analyzer - INFO - 分析进度: 27/51 - Flighty Airports
+2026-03-26 02:23:02,467 - analyzer - ERROR - AI分析失败: Data centers are transitioning from AC to DC - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:02,467 - analyzer - INFO - 分析进度: 28/51 - Data centers are transitioning
+2026-03-26 02:23:03,239 - analyzer - ERROR - AI分析失败: With $3.5B in fresh capital, Kleiner Perkins is go - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:03,239 - analyzer - INFO - 分析进度: 29/51 - With $3.5B in fresh capital, K
+2026-03-26 02:23:04,030 - analyzer - ERROR - AI分析失败: VitruvianOS – Desktop Linux Inspired by the BeOS - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:04,030 - analyzer - INFO - 分析进度: 30/51 - VitruvianOS – Desktop Linux In
+2026-03-26 02:23:04,803 - analyzer - ERROR - AI分析失败: Regular army and reserve components enlistment pro - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:04,804 - analyzer - INFO - 分析进度: 31/51 - Regular army and reserve compo
+2026-03-26 02:23:05,585 - analyzer - ERROR - AI分析失败: Miscellanea: The War in Iran - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:05,585 - analyzer - INFO - 分析进度: 32/51 - Miscellanea: The War in Iran
+2026-03-26 02:23:06,361 - analyzer - ERROR - AI分析失败: TurboQuant: Redefining AI efficiency with extreme  - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:06,362 - analyzer - INFO - 分析进度: 33/51 - TurboQuant: Redefining AI effi
+2026-03-26 02:23:07,132 - analyzer - ERROR - AI分析失败: Why I forked httpx - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:07,132 - analyzer - INFO - 分析进度: 34/51 - Why I forked httpx
+2026-03-26 02:23:07,903 - analyzer - ERROR - AI分析失败: Meta told to pay $375M for misleading users over c - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:07,903 - analyzer - INFO - 分析进度: 35/51 - Meta told to pay $375M for mis
+2026-03-26 02:23:08,678 - analyzer - ERROR - AI分析失败: I tried to prove I'm not AI. My aunt wasn't convin - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:08,678 - analyzer - INFO - 分析进度: 36/51 - I tried to prove I'm not AI. M
+2026-03-26 02:23:09,445 - analyzer - ERROR - AI分析失败: Lucid Bots raises $20M to keep up with demand for  - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:09,445 - analyzer - INFO - 分析进度: 37/51 - Lucid Bots raises $20M to keep
+2026-03-26 02:23:10,219 - analyzer - ERROR - AI分析失败: Local LLM App by Ente - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:10,219 - analyzer - INFO - 分析进度: 38/51 - Local LLM App by Ente
+2026-03-26 02:23:10,989 - analyzer - ERROR - AI分析失败: With Sift, two ex-SpaceX engineers are bringing th - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:10,989 - analyzer - INFO - 分析进度: 39/51 - With Sift, two ex-SpaceX engin
+2026-03-26 02:23:11,758 - analyzer - ERROR - AI分析失败: Thoughts on Slowing the Fuck Down - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:11,758 - analyzer - INFO - 分析进度: 40/51 - Thoughts on Slowing the Fuck D
+2026-03-26 02:23:12,547 - analyzer - ERROR - AI分析失败: Meta turns to AI to make shopping easier on Instag - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:12,547 - analyzer - INFO - 分析进度: 41/51 - Meta turns to AI to make shopp
+2026-03-26 02:23:13,317 - analyzer - ERROR - AI分析失败: Apple Just Lost Me - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:13,317 - analyzer - INFO - 分析进度: 42/51 - Apple Just Lost Me
+2026-03-26 02:23:14,087 - analyzer - ERROR - AI分析失败: Meta launches new initiative to support entreprene - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:14,088 - analyzer - INFO - 分析进度: 43/51 - Meta launches new initiative t
+2026-03-26 02:23:14,859 - analyzer - ERROR - AI分析失败: Granola raises $125M, hits $1.5B valuation as it e - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:14,859 - analyzer - INFO - 分析进度: 44/51 - Granola raises $125M, hits $1.
+2026-03-26 02:23:15,630 - analyzer - ERROR - AI分析失败: Antimatter has been transported for the first time - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:15,630 - analyzer - INFO - 分析进度: 45/51 - Antimatter has been transporte
+2026-03-26 02:23:16,396 - analyzer - ERROR - AI分析失败: Supreme Court Sides with Cox in Copyright Fight ov - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:16,396 - analyzer - INFO - 分析进度: 46/51 - Supreme Court Sides with Cox i
+2026-03-26 02:23:17,160 - analyzer - ERROR - AI分析失败: Reddit takes on the bots with new ‘human verificat - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:17,161 - analyzer - INFO - 分析进度: 47/51 - Reddit takes on the bots with 
+2026-03-26 02:23:17,936 - analyzer - ERROR - AI分析失败: Slovenian officials blame Israeli firm Black Cube  - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:17,936 - analyzer - INFO - 分析进度: 48/51 - Slovenian officials blame Isra
+2026-03-26 02:23:18,716 - analyzer - ERROR - AI分析失败: Jury says Meta knowingly harmed children for profi - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:18,716 - analyzer - INFO - 分析进度: 49/51 - Jury says Meta knowingly harme
+2026-03-26 02:23:19,575 - analyzer - ERROR - AI分析失败: Google launches Lyria 3 Pro music generation model - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:19,575 - analyzer - INFO - 分析进度: 50/51 - Google launches Lyria 3 Pro mu
+2026-03-26 02:23:20,345 - analyzer - ERROR - AI分析失败: Bernie Sanders and AOC propose a ban on data cente - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 02:23:20,346 - analyzer - INFO - 分析进度: 51/51 - Bernie Sanders and AOC propose
+2026-03-26 02:23:20,846 - analyzer - INFO - 分析完成: 51 篇
+2026-03-26 02:23:20,847 - __main__ - INFO - 
+[步骤5] 筛选排序...
+2026-03-26 02:23:20,847 - analyzer - INFO - 筛选结果: 51 -> 0 -> 0
+2026-03-26 02:23:20,847 - __main__ - WARNING - 没有文章通过筛选
+2026-03-26 10:27:12,617 - __main__ - INFO - ==================================================
+2026-03-26 10:27:12,617 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 10:27:12,617 - __main__ - INFO - 时间: 2026-03-26 10:27:12
+2026-03-26 10:27:12,617 - __main__ - INFO - ==================================================
+2026-03-26 10:27:12,618 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 10:27:12,618 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 10:27:12,618 - fetcher - INFO - 开始并发抓取 6 个RSS源
+2026-03-26 10:27:12,618 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 10:27:12,618 - fetcher - INFO - 开始抓取: Hacker News (https://hnrss.org/newest?points=100)
+2026-03-26 10:27:12,618 - fetcher - INFO - 开始抓取: Instrumental (https://www.instrumentalcomms.com/blog/rss.xml)
+2026-03-26 10:27:12,618 - fetcher - INFO - 开始抓取: 布沙伊洞穴 (https://bushaicave.com/feed/)
+2026-03-26 10:27:12,618 - fetcher - INFO - 开始抓取: TechPuts (https://techputs.com/category/news/feed/)
+2026-03-26 10:27:12,618 - fetcher - INFO - 开始抓取: AI News (https://rss.app/feeds/XfSbeuWclE9vCgI5.xml)
+2026-03-26 10:27:13,245 - fetcher - ERROR - HTTP 404: https://rss.app/feeds/XfSbeuWclE9vCgI5.xml
+2026-03-26 10:27:13,245 - fetcher - ERROR - 抓取失败: AI News
+2026-03-26 10:27:13,356 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 10:27:13,490 - fetcher - INFO - 抓取完成: 布沙伊洞穴 (10 篇)
+2026-03-26 10:27:14,135 - fetcher - ERROR - HTTP 403: https://www.instrumentalcomms.com/blog/rss.xml
+2026-03-26 10:27:14,135 - fetcher - ERROR - 抓取失败: Instrumental
+2026-03-26 10:27:14,345 - fetcher - INFO - 抓取完成: TechPuts (10 篇)
+2026-03-26 10:27:14,481 - fetcher - INFO - 提取完整正文: Hacker News (20 篇)
+2026-03-26 10:27:26,008 - fetcher - ERROR - HTTP 403: https://codepen.io/mrdoob_/full/NPRwLZd
+2026-03-26 10:27:32,703 - fetcher - ERROR - HTTP 403: https://www.nytimes.com/2026/03/25/technology/social-media-trial-verdict.html
+2026-03-26 10:27:33,818 - fetcher - ERROR - HTTP 403: https://www.nytimes.com/2026/03/25/books/tracy-kidder-dead.html
+2026-03-26 10:27:35,064 - fetcher - ERROR - HTTP 403: https://www.latimes.com/business/story/2026-03-25/jury-says-meta-knowingly-harmed-children-for-profit-awarding-landmark-verdict
+2026-03-26 10:27:36,266 - fetcher - ERROR - HTTP 403: https://www.wsj.com/world/europe/spies-lies-and-fake-investors-in-disguise-how-plotters-tried-to-flip-a-european-election-1f42b39a
+2026-03-26 10:27:42,829 - fetcher - ERROR - HTTP 403: https://supreme.justia.com/cases/federal/us/607/24-171/
+2026-03-26 10:27:43,946 - fetcher - ERROR - HTTP 403: https://www.nytimes.com/2026/03/25/us/politics/supreme-court-cox-music-copyright.html
+2026-03-26 10:27:48,733 - fetcher - INFO - 抓取完成: Hacker News (20 篇)
+2026-03-26 10:27:48,733 - fetcher - INFO - 总计抓取 60 篇文章
+2026-03-26 10:27:48,734 - __main__ - INFO - 抓取完成: 60 篇文章
+2026-03-26 10:27:48,734 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 10:27:48,786 - __main__ - INFO - 去重后: 51 篇文章
+2026-03-26 10:27:48,786 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 10:27:48,786 - __main__ - INFO - 待处理: 51 篇新文章
+2026-03-26 10:27:48,786 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 10:27:48,798 - analyzer - INFO - AI后端初始化: kimi
+2026-03-26 10:27:48,798 - analyzer - INFO - 开始AI分析 51 篇文章
+2026-03-26 10:27:52,893 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:27:52,895 - analyzer - ERROR - AI分析失败: Instagram to Alert Parents if Teens Search for Sui - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:27:52,895 - analyzer - INFO - 分析进度: 1/51 - Instagram to Alert Parents if 
+2026-03-26 10:27:55,457 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:27:55,458 - analyzer - ERROR - AI分析失败: ChatGPT Uninstalls Surge 295% After OpenAI’s DoD D - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:27:55,458 - analyzer - INFO - 分析进度: 2/51 - ChatGPT Uninstalls Surge 295% 
+2026-03-26 10:27:58,028 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:27:58,030 - analyzer - ERROR - AI分析失败: Apple Launches iPhone 17e With Advanced AI Feature - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:27:58,030 - analyzer - INFO - 分析进度: 3/51 - Apple Launches iPhone 17e With
+2026-03-26 10:27:59,177 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:27:59,178 - analyzer - ERROR - AI分析失败: Microsoft’s “Project Helix” Revealed as Codename f - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:27:59,178 - analyzer - INFO - 分析进度: 4/51 - Microsoft’s “Project Helix” Re
+2026-03-26 10:28:01,244 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:01,246 - analyzer - ERROR - AI分析失败: Countries Moving to Ban Social Media for Children  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:01,251 - analyzer - INFO - 分析进度: 5/51 - Countries Moving to Ban Social
+2026-03-26 10:28:02,375 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:02,376 - analyzer - ERROR - AI分析失败: One-Minute Daily AI News 3/15/2026 - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:02,376 - analyzer - INFO - 分析进度: 6/51 - One-Minute Daily AI News 3/15/
+2026-03-26 10:28:04,048 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:04,049 - analyzer - ERROR - AI分析失败: Instagram DMs Will Lose End-to-End Encryption Afte - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:04,049 - analyzer - INFO - 分析进度: 7/51 - Instagram DMs Will Lose End-to
+2026-03-26 10:28:05,202 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:05,203 - analyzer - ERROR - AI分析失败: The Dictionary Sues OpenAI Over AI Training Data - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:05,203 - analyzer - INFO - 分析进度: 8/51 - The Dictionary Sues OpenAI Ove
+2026-03-26 10:28:06,354 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:06,355 - analyzer - ERROR - AI分析失败: Facebook Pays Creators to Attract Them From TikTok - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:06,360 - analyzer - INFO - 分析进度: 9/51 - Facebook Pays Creators to Attr
+2026-03-26 10:28:07,492 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:07,493 - analyzer - ERROR - AI分析失败: Experimental AI agent breaks out of test environme - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:07,493 - analyzer - INFO - 分析进度: 10/51 - Experimental AI agent breaks o
+2026-03-26 10:28:08,642 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:08,643 - analyzer - ERROR - AI分析失败: Elon Musk unveils $25 billion Terafab chip project - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:08,644 - analyzer - INFO - 分析进度: 11/51 - Elon Musk unveils $25 billion 
+2026-03-26 10:28:09,761 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:09,763 - analyzer - ERROR - AI分析失败: Arm is releasing the first in-house chip in its 35 - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:09,763 - analyzer - INFO - 分析进度: 12/51 - Arm is releasing the first in-
+2026-03-26 10:28:10,886 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:10,888 - analyzer - ERROR - AI分析失败: Databricks bought two startups to underpin its new - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:10,889 - analyzer - INFO - 分析进度: 13/51 - Databricks bought two startups
+2026-03-26 10:28:12,019 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:12,021 - analyzer - ERROR - AI分析失败: Spotify tests new tool to stop AI slop from being  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:12,021 - analyzer - INFO - 分析进度: 14/51 - Spotify tests new tool to stop
+2026-03-26 10:28:13,150 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:13,151 - analyzer - ERROR - AI分析失败: Anthropic hands Claude Code more control, but keep - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:13,151 - analyzer - INFO - 分析进度: 15/51 - Anthropic hands Claude Code mo
+2026-03-26 10:28:14,272 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:14,274 - analyzer - ERROR - AI分析失败: Kentucky woman rejects $26M offer to turn her farm - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:14,274 - analyzer - INFO - 分析进度: 16/51 - Kentucky woman rejects $26M of
+2026-03-26 10:28:15,405 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:15,406 - analyzer - ERROR - AI分析失败: OpenAI’s Sora was the creepiest app on your phone  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:15,406 - analyzer - INFO - 分析进度: 17/51 - OpenAI’s Sora was the creepies
+2026-03-26 10:28:17,046 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:17,047 - analyzer - ERROR - AI分析失败: With $3.5B in fresh capital, Kleiner Perkins is go - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:17,052 - analyzer - INFO - 分析进度: 18/51 - With $3.5B in fresh capital, K
+2026-03-26 10:28:18,798 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:18,800 - analyzer - ERROR - AI分析失败: Lucid Bots raises $20M to keep up with demand for  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:18,800 - analyzer - INFO - 分析进度: 19/51 - Lucid Bots raises $20M to keep
+2026-03-26 10:28:20,280 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:20,281 - analyzer - ERROR - AI分析失败: With Sift, two ex-SpaceX engineers are bringing th - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:20,281 - analyzer - INFO - 分析进度: 20/51 - With Sift, two ex-SpaceX engin
+2026-03-26 10:28:21,709 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:21,710 - analyzer - ERROR - AI分析失败: Meta turns to AI to make shopping easier on Instag - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:21,710 - analyzer - INFO - 分析进度: 21/51 - Meta turns to AI to make shopp
+2026-03-26 10:28:23,122 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:23,124 - analyzer - ERROR - AI分析失败: Meta launches new initiative to support entreprene - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:23,124 - analyzer - INFO - 分析进度: 22/51 - Meta launches new initiative t
+2026-03-26 10:28:24,551 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:24,553 - analyzer - ERROR - AI分析失败: Granola raises $125M, hits $1.5B valuation as it e - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:24,553 - analyzer - INFO - 分析进度: 23/51 - Granola raises $125M, hits $1.
+2026-03-26 10:28:26,216 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:26,218 - analyzer - ERROR - AI分析失败: Antimatter has been transported for the first time - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:26,218 - analyzer - INFO - 分析进度: 24/51 - Antimatter has been transporte
+2026-03-26 10:28:27,636 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:27,638 - analyzer - ERROR - AI分析失败: Supreme Court Sides with Cox in Copyright Fight ov - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:27,638 - analyzer - INFO - 分析进度: 25/51 - Supreme Court Sides with Cox i
+2026-03-26 10:28:29,084 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:29,086 - analyzer - ERROR - AI分析失败: Harvey confirms $11B valuation: Sequoia triples do - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:29,086 - analyzer - INFO - 分析进度: 26/51 - Harvey confirms $11B valuation
+2026-03-26 10:28:30,496 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:30,498 - analyzer - ERROR - AI分析失败: Sony V. Cox Decision Reversed - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:30,498 - analyzer - INFO - 分析进度: 27/51 - Sony V. Cox Decision Reversed
+2026-03-26 10:28:32,176 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:32,177 - analyzer - ERROR - AI分析失败: Musketeer d'Artagnan's remains believed found unde - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:32,178 - analyzer - INFO - 分析进度: 28/51 - Musketeer d'Artagnan's remains
+2026-03-26 10:28:35,041 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:35,043 - analyzer - ERROR - AI分析失败: Quantization from the Ground Up - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:35,043 - analyzer - INFO - 分析进度: 29/51 - Quantization from the Ground U
+2026-03-26 10:28:36,709 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:36,710 - analyzer - ERROR - AI分析失败: A Eulogy for Vim - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:36,710 - analyzer - INFO - 分析进度: 30/51 - A Eulogy for Vim
+2026-03-26 10:28:38,122 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:38,124 - analyzer - ERROR - AI分析失败: Reddit takes on the bots with new ‘human verificat - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:38,124 - analyzer - INFO - 分析进度: 31/51 - Reddit takes on the bots with 
+2026-03-26 10:28:39,548 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:39,549 - analyzer - ERROR - AI分析失败: Slovenian officials blame Israeli firm Black Cube  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:39,549 - analyzer - INFO - 分析进度: 32/51 - Slovenian officials blame Isra
+2026-03-26 10:28:40,997 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:40,998 - analyzer - ERROR - AI分析失败: Jury says Meta knowingly harmed children for profi - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:40,999 - analyzer - INFO - 分析进度: 33/51 - Jury says Meta knowingly harme
+2026-03-26 10:28:42,407 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:42,408 - analyzer - ERROR - AI分析失败: Google launches Lyria 3 Pro music generation model - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:42,408 - analyzer - INFO - 分析进度: 34/51 - Google launches Lyria 3 Pro mu
+2026-03-26 10:28:43,647 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:43,648 - analyzer - ERROR - AI分析失败: Tracy Kidder has died - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:43,649 - analyzer - INFO - 分析进度: 35/51 - Tracy Kidder has died
+2026-03-26 10:28:45,282 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:45,284 - analyzer - ERROR - AI分析失败: Bernie Sanders and AOC propose a ban on data cente - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:45,289 - analyzer - INFO - 分析进度: 36/51 - Bernie Sanders and AOC propose
+2026-03-26 10:28:46,695 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:46,696 - analyzer - ERROR - AI分析失败: Meta and YouTube found negligent in landmark socia - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:46,696 - analyzer - INFO - 分析进度: 37/51 - Meta and YouTube found neglige
+2026-03-26 10:28:49,152 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:49,154 - analyzer - ERROR - AI分析失败: ARC-AGI-3 - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:49,154 - analyzer - INFO - 分析进度: 38/51 - ARC-AGI-3
+2026-03-26 10:28:50,563 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:50,568 - analyzer - ERROR - AI分析失败: 90% of Claude-linked output going to GitHub repos  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:50,568 - analyzer - INFO - 分析进度: 39/51 - 90% of Claude-linked output go
+2026-03-26 10:28:51,987 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:51,988 - analyzer - ERROR - AI分析失败: Melania Trump wants a robot to homeschool your chi - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:51,988 - analyzer - INFO - 分析进度: 40/51 - Melania Trump wants a robot to
+2026-03-26 10:28:53,382 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:53,382 - analyzer - ERROR - AI分析失败: Ball Pit - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:53,382 - analyzer - INFO - 分析进度: 41/51 - Ball Pit
+2026-03-26 10:28:55,444 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:55,445 - analyzer - ERROR - AI分析失败: Updates to GitHub Copilot interaction data usage p - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:55,446 - analyzer - INFO - 分析进度: 42/51 - Updates to GitHub Copilot inte
+2026-03-26 10:28:57,100 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:57,101 - analyzer - ERROR - AI分析失败: Apple randomly closes bug reports unless you "veri - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:57,102 - analyzer - INFO - 分析进度: 43/51 - Apple randomly closes bug repo
+2026-03-26 10:28:58,503 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:28:58,505 - analyzer - ERROR - AI分析失败: FreeCAD  v1.1 - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:28:58,505 - analyzer - INFO - 分析进度: 44/51 - FreeCAD  v1.1
+2026-03-26 10:29:00,165 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:29:00,167 - analyzer - ERROR - AI分析失败: Sodium-ion EV battery breakthrough delivers 11-min - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:29:00,167 - analyzer - INFO - 分析进度: 45/51 - Sodium-ion EV battery breakthr
+2026-03-26 10:29:01,573 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:29:01,574 - analyzer - ERROR - AI分析失败: The EU still wants to scan  your private messages  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:29:01,575 - analyzer - INFO - 分析进度: 46/51 - The EU still wants to scan  yo
+2026-03-26 10:29:02,995 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:29:02,997 - analyzer - ERROR - AI分析失败: Google unveils TurboQuant, a new AI memory compres - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:29:02,997 - analyzer - INFO - 分析进度: 47/51 - Google unveils TurboQuant, a n
+2026-03-26 10:29:04,650 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:29:04,651 - analyzer - ERROR - AI分析失败: China is mass-producing hypersonic missiles for $9 - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:29:04,651 - analyzer - INFO - 分析进度: 48/51 - China is mass-producing hypers
+2026-03-26 10:29:06,307 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:29:06,308 - analyzer - ERROR - AI分析失败: Running Tesla Model 3's computer on my desk using  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:29:06,308 - analyzer - INFO - 分析进度: 49/51 - Running Tesla Model 3's comput
+2026-03-26 10:29:07,715 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:29:07,716 - analyzer - ERROR - AI分析失败: The AI skills gap is here, says AI company, and po - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:29:07,716 - analyzer - INFO - 分析进度: 50/51 - The AI skills gap is here, say
+2026-03-26 10:29:09,134 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 10:29:09,135 - analyzer - ERROR - AI分析失败: Mercor competitor Deccan AI raises $25M, sources e - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 10:29:09,135 - analyzer - INFO - 分析进度: 51/51 - Mercor competitor Deccan AI ra
+2026-03-26 10:29:09,636 - analyzer - INFO - 分析完成: 51 篇
+2026-03-26 10:29:09,636 - __main__ - INFO - 
+[步骤5] 筛选排序...
+2026-03-26 10:29:09,636 - analyzer - INFO - 筛选结果: 51 -> 0 -> 0
+2026-03-26 10:29:09,636 - __main__ - WARNING - 没有文章通过筛选
+2026-03-26 11:00:16,303 - __main__ - INFO - ==================================================
+2026-03-26 11:00:16,303 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 11:00:16,303 - __main__ - INFO - 时间: 2026-03-26 11:00:16
+2026-03-26 11:00:16,303 - __main__ - INFO - ==================================================
+2026-03-26 11:00:16,303 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 11:00:16,303 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 11:00:16,303 - fetcher - INFO - 开始并发抓取 4 个RSS源
+2026-03-26 11:00:16,303 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 11:00:16,304 - fetcher - INFO - 开始抓取: Hacker News (https://hnrss.org/newest?points=100)
+2026-03-26 11:00:16,304 - fetcher - INFO - 开始抓取: 布沙伊洞穴 (https://bushaicave.com/feed/)
+2026-03-26 11:00:16,304 - fetcher - INFO - 开始抓取: TechPuts (https://techputs.com/category/news/feed/)
+2026-03-26 11:00:17,079 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 11:00:17,222 - fetcher - INFO - 抓取完成: 布沙伊洞穴 (10 篇)
+2026-03-26 11:00:18,044 - fetcher - INFO - 抓取完成: TechPuts (10 篇)
+2026-03-26 11:00:18,239 - fetcher - INFO - 提取完整正文: Hacker News (20 篇)
+2026-03-26 11:00:19,482 - fetcher - ERROR - HTTP 403: https://statmodeling.stat.columbia.edu/2026/03/24/false-claims-in-a-published-no-corrections-no-consequences-welcome-to-the-business-school/?unapproved=2412259&moderation-hash=80fae7fdc82aee50eb3cb14cd8c0b080#comment-2412259
+2026-03-26 11:00:22,197 - fetcher - ERROR - HTTP 403: https://www.rnz.co.nz/news/national/590645/health-nz-staff-told-to-stop-using-chatgpt-to-write-clinical-notes
+2026-03-26 11:00:32,833 - fetcher - ERROR - HTTP 403: https://codepen.io/mrdoob_/full/NPRwLZd
+2026-03-26 11:00:39,711 - fetcher - ERROR - HTTP 403: https://www.nytimes.com/2026/03/25/technology/social-media-trial-verdict.html
+2026-03-26 11:00:40,829 - fetcher - ERROR - HTTP 403: https://www.nytimes.com/2026/03/25/books/tracy-kidder-dead.html
+2026-03-26 11:00:42,017 - fetcher - ERROR - HTTP 403: https://www.latimes.com/business/story/2026-03-25/jury-says-meta-knowingly-harmed-children-for-profit-awarding-landmark-verdict
+2026-03-26 11:00:43,276 - fetcher - ERROR - HTTP 403: https://www.wsj.com/world/europe/spies-lies-and-fake-investors-in-disguise-how-plotters-tried-to-flip-a-european-election-1f42b39a
+2026-03-26 11:00:50,487 - fetcher - ERROR - HTTP 403: https://supreme.justia.com/cases/federal/us/607/24-171/
+2026-03-26 11:00:50,989 - fetcher - INFO - 抓取完成: Hacker News (20 篇)
+2026-03-26 11:00:50,990 - fetcher - INFO - 总计抓取 60 篇文章
+2026-03-26 11:00:50,990 - __main__ - INFO - 抓取完成: 60 篇文章
+2026-03-26 11:00:50,990 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 11:00:51,034 - __main__ - INFO - 去重后: 51 篇文章
+2026-03-26 11:00:51,034 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 11:00:51,034 - __main__ - INFO - 待处理: 51 篇新文章
+2026-03-26 11:00:51,034 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 11:00:51,047 - analyzer - INFO - AI后端初始化: kimi
+2026-03-26 11:00:51,047 - analyzer - INFO - 开始AI分析 51 篇文章
+2026-03-26 11:00:56,090 - openai._base_client - INFO - Retrying request to /chat/completions in 0.495252 seconds
+2026-03-26 11:00:58,894 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:00:58,896 - analyzer - ERROR - AI分析失败: Instagram to Alert Parents if Teens Search for Sui - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:00:58,896 - analyzer - INFO - 分析进度: 1/51 - Instagram to Alert Parents if 
+2026-03-26 11:00:59,985 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:00:59,987 - analyzer - ERROR - AI分析失败: ChatGPT Uninstalls Surge 295% After OpenAI’s DoD D - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:00:59,988 - analyzer - INFO - 分析进度: 2/51 - ChatGPT Uninstalls Surge 295% 
+2026-03-26 11:01:01,110 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:01,112 - analyzer - ERROR - AI分析失败: Apple Launches iPhone 17e With Advanced AI Feature - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:01,112 - analyzer - INFO - 分析进度: 3/51 - Apple Launches iPhone 17e With
+2026-03-26 11:01:02,724 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:02,726 - analyzer - ERROR - AI分析失败: Microsoft’s “Project Helix” Revealed as Codename f - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:02,726 - analyzer - INFO - 分析进度: 4/51 - Microsoft’s “Project Helix” Re
+2026-03-26 11:01:03,847 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:03,849 - analyzer - ERROR - AI分析失败: Countries Moving to Ban Social Media for Children  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:03,849 - analyzer - INFO - 分析进度: 5/51 - Countries Moving to Ban Social
+2026-03-26 11:01:05,438 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:05,439 - analyzer - ERROR - AI分析失败: One-Minute Daily AI News 3/15/2026 - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:05,439 - analyzer - INFO - 分析进度: 6/51 - One-Minute Daily AI News 3/15/
+2026-03-26 11:01:06,562 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:06,563 - analyzer - ERROR - AI分析失败: Instagram DMs Will Lose End-to-End Encryption Afte - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:06,568 - analyzer - INFO - 分析进度: 7/51 - Instagram DMs Will Lose End-to
+2026-03-26 11:01:07,678 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:07,680 - analyzer - ERROR - AI分析失败: The Dictionary Sues OpenAI Over AI Training Data - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:07,680 - analyzer - INFO - 分析进度: 8/51 - The Dictionary Sues OpenAI Ove
+2026-03-26 11:01:08,792 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:08,793 - analyzer - ERROR - AI分析失败: Facebook Pays Creators to Attract Them From TikTok - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:08,793 - analyzer - INFO - 分析进度: 9/51 - Facebook Pays Creators to Attr
+2026-03-26 11:01:10,390 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:10,391 - analyzer - ERROR - AI分析失败: Experimental AI agent breaks out of test environme - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:10,391 - analyzer - INFO - 分析进度: 10/51 - Experimental AI agent breaks o
+2026-03-26 11:01:12,597 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:12,599 - analyzer - ERROR - AI分析失败: Elon Musk unveils $25 billion Terafab chip project - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:12,599 - analyzer - INFO - 分析进度: 11/51 - Elon Musk unveils $25 billion 
+2026-03-26 11:01:14,172 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:14,174 - analyzer - ERROR - AI分析失败: Databricks bought two startups to underpin its new - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:14,174 - analyzer - INFO - 分析进度: 12/51 - Databricks bought two startups
+2026-03-26 11:01:15,510 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:15,511 - analyzer - ERROR - AI分析失败: Spotify tests new tool to stop AI slop from being  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:15,511 - analyzer - INFO - 分析进度: 13/51 - Spotify tests new tool to stop
+2026-03-26 11:01:16,845 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:16,846 - analyzer - ERROR - AI分析失败: Anthropic hands Claude Code more control, but keep - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:16,846 - analyzer - INFO - 分析进度: 14/51 - Anthropic hands Claude Code mo
+2026-03-26 11:01:18,183 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:18,184 - analyzer - ERROR - AI分析失败: Kentucky woman rejects $26M offer to turn her farm - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:18,184 - analyzer - INFO - 分析进度: 15/51 - Kentucky woman rejects $26M of
+2026-03-26 11:01:19,911 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:19,912 - analyzer - ERROR - AI分析失败: OpenAI’s Sora was the creepiest app on your phone  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:19,913 - analyzer - INFO - 分析进度: 16/51 - OpenAI’s Sora was the creepies
+2026-03-26 11:01:21,255 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:21,256 - analyzer - ERROR - AI分析失败: With $3.5B in fresh capital, Kleiner Perkins is go - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:21,257 - analyzer - INFO - 分析进度: 17/51 - With $3.5B in fresh capital, K
+2026-03-26 11:01:22,608 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:22,609 - analyzer - ERROR - AI分析失败: Lucid Bots raises $20M to keep up with demand for  - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:22,609 - analyzer - INFO - 分析进度: 18/51 - Lucid Bots raises $20M to keep
+2026-03-26 11:01:24,754 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:24,755 - analyzer - ERROR - AI分析失败: With Sift, two ex-SpaceX engineers are bringing th - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:24,755 - analyzer - INFO - 分析进度: 19/51 - With Sift, two ex-SpaceX engin
+2026-03-26 11:01:26,479 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:26,480 - analyzer - ERROR - AI分析失败: Meta turns to AI to make shopping easier on Instag - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:26,480 - analyzer - INFO - 分析进度: 20/51 - Meta turns to AI to make shopp
+2026-03-26 11:01:28,060 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:28,062 - analyzer - ERROR - AI分析失败: Meta launches new initiative to support entreprene - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:28,062 - analyzer - INFO - 分析进度: 21/51 - Meta launches new initiative t
+2026-03-26 11:01:29,461 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:29,462 - analyzer - ERROR - AI分析失败: Granola raises $125M, hits $1.5B valuation as it e - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:29,462 - analyzer - INFO - 分析进度: 22/51 - Granola raises $125M, hits $1.
+2026-03-26 11:01:30,842 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/coding/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-26 11:01:30,843 - analyzer - ERROR - AI分析失败: Harvey confirms $11B valuation: Sequoia triples do - Error code: 404 - {'code': 5, 'error': 'url.not_found', 'message': '没找到对象', 'method': 'POST', 'scode': '0x5', 'status': False, 'ua': 'AsyncOpenAI/Python 1.54.0', 'url': '/coding/v1/chat/completions'}
+2026-03-26 11:01:30,843 - analyzer - INFO - 分析进度: 23/51 - Harvey confirms $11B valuation
+2026-03-26 11:46:34,605 - __main__ - INFO - ==================================================
+2026-03-26 11:46:34,605 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 11:46:34,605 - __main__ - INFO - 时间: 2026-03-26 11:46:34
+2026-03-26 11:46:34,605 - __main__ - INFO - ==================================================
+2026-03-26 11:46:34,605 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 11:46:34,605 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 11:46:34,605 - fetcher - INFO - 开始并发抓取 4 个RSS源
+2026-03-26 11:46:34,605 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 11:46:34,606 - fetcher - INFO - 开始抓取: Hacker News (https://hnrss.org/newest?points=100)
+2026-03-26 11:46:34,606 - fetcher - INFO - 开始抓取: 布沙伊洞穴 (https://bushaicave.com/feed/)
+2026-03-26 11:46:34,606 - fetcher - INFO - 开始抓取: TechPuts (https://techputs.com/category/news/feed/)
+2026-03-26 11:46:35,385 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 11:46:35,519 - fetcher - INFO - 抓取完成: 布沙伊洞穴 (10 篇)
+2026-03-26 11:46:36,310 - fetcher - INFO - 抓取完成: TechPuts (10 篇)
+2026-03-26 11:46:39,459 - fetcher - INFO - 提取完整正文: Hacker News (20 篇)
+2026-03-26 11:46:40,487 - fetcher - ERROR - HTTP 403: https://statmodeling.stat.columbia.edu/2026/03/24/false-claims-in-a-published-no-corrections-no-consequences-welcome-to-the-business-school/?unapproved=2412259&moderation-hash=80fae7fdc82aee50eb3cb14cd8c0b080#comment-2412259
+2026-03-26 11:47:11,631 - fetcher - ERROR - 请求失败 https://www.cbc.ca/radio/asithappens/11-year-dog-reunion-9.7140780: 
+2026-03-26 11:47:14,458 - fetcher - ERROR - HTTP 403: https://www.rnz.co.nz/news/national/590645/health-nz-staff-told-to-stop-using-chatgpt-to-write-clinical-notes
+2026-03-26 11:47:25,697 - fetcher - ERROR - HTTP 403: https://codepen.io/mrdoob_/full/NPRwLZd
+2026-03-26 11:47:32,422 - fetcher - ERROR - HTTP 403: https://www.nytimes.com/2026/03/25/technology/social-media-trial-verdict.html
+2026-03-26 11:47:33,537 - fetcher - ERROR - HTTP 403: https://www.nytimes.com/2026/03/25/books/tracy-kidder-dead.html
+2026-03-26 11:47:34,685 - fetcher - ERROR - HTTP 403: https://www.latimes.com/business/story/2026-03-25/jury-says-meta-knowingly-harmed-children-for-profit-awarding-landmark-verdict
+2026-03-26 11:47:36,033 - fetcher - ERROR - HTTP 403: https://www.wsj.com/world/europe/spies-lies-and-fake-investors-in-disguise-how-plotters-tried-to-flip-a-european-election-1f42b39a
+2026-03-26 11:47:43,037 - fetcher - INFO - 抓取完成: Hacker News (20 篇)
+2026-03-26 11:47:43,038 - fetcher - INFO - 总计抓取 60 篇文章
+2026-03-26 11:47:43,038 - __main__ - INFO - 抓取完成: 60 篇文章
+2026-03-26 11:47:43,038 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 11:47:43,082 - __main__ - INFO - 去重后: 51 篇文章
+2026-03-26 11:47:43,082 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 11:47:43,082 - __main__ - INFO - 待处理: 51 篇新文章
+2026-03-26 11:47:43,082 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 11:47:43,094 - analyzer - INFO - AI后端初始化: kimi
+2026-03-26 11:47:43,094 - analyzer - INFO - 开始AI分析 51 篇文章
+2026-03-26 11:47:48,143 - openai._base_client - INFO - Retrying request to /chat/completions in 0.484399 seconds
+2026-03-26 11:47:51,884 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 11:47:51,887 - analyzer - ERROR - AI分析失败: Instagram to Alert Parents if Teens Search for Sui - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 11:47:51,887 - analyzer - INFO - 分析进度: 1/51 - Instagram to Alert Parents if 
+2026-03-26 11:47:52,948 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 11:47:52,950 - analyzer - ERROR - AI分析失败: ChatGPT Uninstalls Surge 295% After OpenAI’s DoD D - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 11:47:52,950 - analyzer - INFO - 分析进度: 2/51 - ChatGPT Uninstalls Surge 295% 
+2026-03-26 11:47:56,204 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 11:47:56,206 - analyzer - ERROR - AI分析失败: Apple Launches iPhone 17e With Advanced AI Feature - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 11:47:56,207 - analyzer - INFO - 分析进度: 3/51 - Apple Launches iPhone 17e With
+2026-03-26 11:47:57,301 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 11:47:57,303 - analyzer - ERROR - AI分析失败: Microsoft’s “Project Helix” Revealed as Codename f - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 11:47:57,303 - analyzer - INFO - 分析进度: 4/51 - Microsoft’s “Project Helix” Re
+2026-03-26 11:47:58,812 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 11:47:58,813 - analyzer - ERROR - AI分析失败: Countries Moving to Ban Social Media for Children  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 11:47:58,814 - analyzer - INFO - 分析进度: 5/51 - Countries Moving to Ban Social
+2026-03-26 11:48:01,003 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 11:48:01,004 - analyzer - ERROR - AI分析失败: One-Minute Daily AI News 3/15/2026 - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 11:48:01,005 - analyzer - INFO - 分析进度: 6/51 - One-Minute Daily AI News 3/15/
+2026-03-26 12:01:26,711 - __main__ - INFO - ==================================================
+2026-03-26 12:01:26,711 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 12:01:26,711 - __main__ - INFO - 时间: 2026-03-26 12:01:26
+2026-03-26 12:01:26,711 - __main__ - INFO - ==================================================
+2026-03-26 12:01:26,712 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 12:01:26,712 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 12:01:26,712 - fetcher - INFO - 开始并发抓取 1 个RSS源
+2026-03-26 12:01:26,712 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 12:01:28,013 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 12:01:28,013 - fetcher - INFO - 总计抓取 20 篇文章
+2026-03-26 12:01:28,013 - __main__ - INFO - 抓取完成: 20 篇文章
+2026-03-26 12:01:28,013 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 12:01:28,018 - __main__ - INFO - 去重后: 20 篇文章
+2026-03-26 12:01:28,018 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 12:01:28,018 - __main__ - INFO - 待处理: 20 篇新文章
+2026-03-26 12:01:28,018 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 12:01:28,018 - analyzer - INFO - AI后端初始化: gemini
+2026-03-26 12:01:28,018 - analyzer - INFO - 开始AI分析 20 篇文章
+2026-03-26 12:01:29,245 - analyzer - ERROR - AI分析失败: Databricks bought two startups to underpin its new - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 12:01:29,245 - analyzer - INFO - 分析进度: 1/20 - Databricks bought two startups
+2026-03-26 12:01:30,024 - analyzer - ERROR - AI分析失败: Spotify tests new tool to stop AI slop from being  - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 12:01:30,025 - analyzer - INFO - 分析进度: 2/20 - Spotify tests new tool to stop
+2026-03-26 12:01:30,816 - analyzer - ERROR - AI分析失败: Anthropic hands Claude Code more control, but keep - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 12:01:30,817 - analyzer - INFO - 分析进度: 3/20 - Anthropic hands Claude Code mo
+2026-03-26 12:01:31,592 - analyzer - ERROR - AI分析失败: Kentucky woman rejects $26M offer to turn her farm - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 12:01:31,592 - analyzer - INFO - 分析进度: 4/20 - Kentucky woman rejects $26M of
+2026-03-26 12:21:11,054 - __main__ - INFO - ==================================================
+2026-03-26 12:21:11,054 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 12:21:11,054 - __main__ - INFO - 时间: 2026-03-26 12:21:11
+2026-03-26 12:21:11,054 - __main__ - INFO - ==================================================
+2026-03-26 12:21:11,054 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 12:21:11,054 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 12:21:11,054 - fetcher - INFO - 开始并发抓取 1 个RSS源
+2026-03-26 12:21:11,055 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 12:21:11,850 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 12:21:11,850 - fetcher - INFO - 总计抓取 20 篇文章
+2026-03-26 12:21:11,850 - __main__ - INFO - 抓取完成: 20 篇文章
+2026-03-26 12:21:11,850 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 12:21:11,855 - __main__ - INFO - 去重后: 20 篇文章
+2026-03-26 12:21:11,855 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 12:21:11,855 - __main__ - INFO - 待处理: 20 篇新文章
+2026-03-26 12:21:11,855 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 12:21:11,855 - analyzer - INFO - AI后端初始化: gemini
+2026-03-26 12:21:11,855 - analyzer - INFO - 开始AI分析 20 篇文章
+2026-03-26 12:21:12,953 - analyzer - ERROR - AI分析失败: Databricks bought two startups to underpin its new - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 12:21:12,953 - analyzer - INFO - 分析进度: 1/20 - Databricks bought two startups
+2026-03-26 12:21:13,734 - analyzer - ERROR - AI分析失败: Spotify tests new tool to stop AI slop from being  - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 12:21:13,734 - analyzer - INFO - 分析进度: 2/20 - Spotify tests new tool to stop
+2026-03-26 12:21:14,524 - analyzer - ERROR - AI分析失败: Anthropic hands Claude Code more control, but keep - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 12:21:14,525 - analyzer - INFO - 分析进度: 3/20 - Anthropic hands Claude Code mo
+2026-03-26 12:21:15,306 - analyzer - ERROR - AI分析失败: Kentucky woman rejects $26M offer to turn her farm - 400 * GenerateContentRequest.model: unexpected model name format
+
+2026-03-26 12:21:15,307 - analyzer - INFO - 分析进度: 4/20 - Kentucky woman rejects $26M of
+2026-03-26 12:23:11,152 - __main__ - INFO - ==================================================
+2026-03-26 12:23:11,152 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 12:23:11,153 - __main__ - INFO - 时间: 2026-03-26 12:23:11
+2026-03-26 12:23:11,153 - __main__ - INFO - ==================================================
+2026-03-26 12:23:11,153 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 12:23:11,153 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 12:23:11,153 - fetcher - INFO - 开始并发抓取 1 个RSS源
+2026-03-26 12:23:11,153 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 12:23:11,679 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 12:23:11,679 - fetcher - INFO - 总计抓取 20 篇文章
+2026-03-26 12:23:11,679 - __main__ - INFO - 抓取完成: 20 篇文章
+2026-03-26 12:23:11,679 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 12:23:11,684 - __main__ - INFO - 去重后: 20 篇文章
+2026-03-26 12:23:11,684 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 12:23:11,684 - __main__ - INFO - 待处理: 20 篇新文章
+2026-03-26 12:23:11,684 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 12:23:11,696 - analyzer - INFO - AI后端初始化: kimi
+2026-03-26 12:23:11,696 - analyzer - INFO - 开始AI分析 20 篇文章
+2026-03-26 12:23:16,028 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 12:23:16,031 - analyzer - ERROR - AI分析失败: Databricks bought two startups to underpin its new - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 12:23:16,031 - analyzer - INFO - 分析进度: 1/20 - Databricks bought two startups
+2026-03-26 12:23:17,088 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 12:23:17,089 - analyzer - ERROR - AI分析失败: Spotify tests new tool to stop AI slop from being  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 12:23:17,089 - analyzer - INFO - 分析进度: 2/20 - Spotify tests new tool to stop
+2026-03-26 12:23:19,641 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 12:23:19,642 - analyzer - ERROR - AI分析失败: Anthropic hands Claude Code more control, but keep - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 12:23:19,642 - analyzer - INFO - 分析进度: 3/20 - Anthropic hands Claude Code mo
+2026-03-26 12:23:21,173 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 12:23:21,174 - analyzer - ERROR - AI分析失败: Kentucky woman rejects $26M offer to turn her farm - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 12:23:21,175 - analyzer - INFO - 分析进度: 4/20 - Kentucky woman rejects $26M of
+2026-03-26 12:35:04,885 - __main__ - INFO - ==================================================
+2026-03-26 12:35:04,885 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 12:35:04,885 - __main__ - INFO - 时间: 2026-03-26 12:35:04
+2026-03-26 12:35:04,885 - __main__ - INFO - ==================================================
+2026-03-26 12:35:04,885 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 12:35:04,885 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 12:35:04,885 - fetcher - INFO - 开始并发抓取 1 个RSS源
+2026-03-26 12:35:04,885 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 12:35:05,672 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 12:35:05,672 - fetcher - INFO - 总计抓取 20 篇文章
+2026-03-26 12:35:05,672 - __main__ - INFO - 抓取完成: 20 篇文章
+2026-03-26 12:35:05,672 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 12:35:05,677 - __main__ - INFO - 去重后: 20 篇文章
+2026-03-26 12:35:05,677 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 12:35:05,677 - __main__ - INFO - 待处理: 20 篇新文章
+2026-03-26 12:35:05,677 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 12:35:05,689 - analyzer - INFO - AI后端初始化: kimi
+2026-03-26 12:35:05,689 - analyzer - INFO - 开始AI分析 20 篇文章
+2026-03-26 12:35:10,701 - openai._base_client - INFO - Retrying request to /chat/completions in 0.429160 seconds
+2026-03-26 12:35:13,610 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 12:35:13,613 - analyzer - ERROR - AI分析失败: Databricks bought two startups to underpin its new - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 12:35:13,613 - analyzer - INFO - 分析进度: 1/20 - Databricks bought two startups
+2026-03-26 12:35:15,587 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-26 12:35:15,589 - analyzer - ERROR - AI分析失败: Spotify tests new tool to stop AI slop from being  - Error code: 401 - {'error': {'message': 'Invalid Authentication', 'type': 'invalid_authentication_error'}}
+2026-03-26 12:35:15,589 - analyzer - INFO - 分析进度: 2/20 - Spotify tests new tool to stop
+2026-03-26 12:35:55,079 - __main__ - INFO - ==================================================
+2026-03-26 12:35:55,079 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 12:35:55,079 - __main__ - INFO - 时间: 2026-03-26 12:35:55
+2026-03-26 12:35:55,079 - __main__ - INFO - ==================================================
+2026-03-26 12:35:55,079 - __main__ - INFO - 已加载缓存: 0 条记录
+2026-03-26 12:35:55,079 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 12:35:55,079 - fetcher - INFO - 开始并发抓取 1 个RSS源
+2026-03-26 12:35:55,079 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 12:35:55,770 - fetcher - INFO - 抓取完成: TechCrunch AI (20 篇)
+2026-03-26 12:35:55,770 - fetcher - INFO - 总计抓取 20 篇文章
+2026-03-26 12:35:55,770 - __main__ - INFO - 抓取完成: 20 篇文章
+2026-03-26 12:35:55,771 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 12:35:55,776 - __main__ - INFO - 去重后: 20 篇文章
+2026-03-26 12:35:55,776 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 12:35:55,776 - __main__ - INFO - 待处理: 20 篇新文章
+2026-03-26 12:35:55,776 - __main__ - INFO - 
+[步骤4] AI分析...
+2026-03-26 12:35:55,776 - analyzer - INFO - AI后端初始化: gemini
+2026-03-26 12:35:55,776 - analyzer - INFO - 开始AI分析 20 篇文章
+2026-03-26 12:36:00,664 - analyzer - INFO - 分析进度: 1/20 - Databricks bought two startups
+2026-03-26 12:36:05,694 - analyzer - INFO - 分析进度: 2/20 - Spotify tests new tool to stop
+2026-03-26 12:36:10,495 - analyzer - INFO - 分析进度: 3/20 - Anthropic hands Claude Code mo
+2026-03-26 12:36:17,250 - analyzer - INFO - 分析进度: 4/20 - Kentucky woman rejects $26M of
+2026-03-26 12:36:21,896 - analyzer - INFO - 分析进度: 5/20 - OpenAI’s Sora was the creepies
+2026-03-26 12:36:26,184 - analyzer - INFO - 分析进度: 6/20 - With $3.5B in fresh capital, K
+2026-03-26 12:36:26,987 - analyzer - ERROR - AI分析失败: Lucid Bots raises $20M to keep up with demand for  - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 33.157466523s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 33
+}
+]
+2026-03-26 12:36:26,988 - analyzer - INFO - 分析进度: 7/20 - Lucid Bots raises $20M to keep
+2026-03-26 12:36:27,791 - analyzer - ERROR - AI分析失败: With Sift, two ex-SpaceX engineers are bringing th - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 32.355434515s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 32
+}
+]
+2026-03-26 12:36:27,791 - analyzer - INFO - 分析进度: 8/20 - With Sift, two ex-SpaceX engin
+2026-03-26 12:36:32,795 - analyzer - INFO - 分析进度: 9/20 - Meta turns to AI to make shopp
+2026-03-26 12:36:33,587 - analyzer - ERROR - AI分析失败: Meta launches new initiative to support entreprene - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 26.557168339s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 26
+}
+]
+2026-03-26 12:36:33,588 - analyzer - INFO - 分析进度: 10/20 - Meta launches new initiative t
+2026-03-26 12:36:34,383 - analyzer - ERROR - AI分析失败: Granola raises $125M, hits $1.5B valuation as it e - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 25.763029609s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 25
+}
+]
+2026-03-26 12:36:34,383 - analyzer - INFO - 分析进度: 11/20 - Granola raises $125M, hits $1.
+2026-03-26 12:36:35,189 - analyzer - ERROR - AI分析失败: Harvey confirms $11B valuation: Sequoia triples do - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 24.96152005s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 24
+}
+]
+2026-03-26 12:36:35,189 - analyzer - INFO - 分析进度: 12/20 - Harvey confirms $11B valuation
+2026-03-26 12:36:35,994 - analyzer - ERROR - AI分析失败: Reddit takes on the bots with new ‘human verificat - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 24.152859408s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 24
+}
+]
+2026-03-26 12:36:35,994 - analyzer - INFO - 分析进度: 13/20 - Reddit takes on the bots with 
+2026-03-26 12:36:36,814 - analyzer - ERROR - AI分析失败: Google launches Lyria 3 Pro music generation model - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 23.335963434s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 23
+}
+]
+2026-03-26 12:36:36,815 - analyzer - INFO - 分析进度: 14/20 - Google launches Lyria 3 Pro mu
+2026-03-26 12:36:37,601 - analyzer - ERROR - AI分析失败: Bernie Sanders and AOC propose a ban on data cente - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 22.543133183s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 22
+}
+]
+2026-03-26 12:36:37,602 - analyzer - INFO - 分析进度: 15/20 - Bernie Sanders and AOC propose
+2026-03-26 12:36:38,400 - analyzer - ERROR - AI分析失败: Melania Trump wants a robot to homeschool your chi - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 21.748065765s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 21
+}
+]
+2026-03-26 12:36:38,400 - analyzer - INFO - 分析进度: 16/20 - Melania Trump wants a robot to
+2026-03-26 12:36:39,190 - analyzer - ERROR - AI分析失败: Google unveils TurboQuant, a new AI memory compres - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 20.951754531s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 20
+}
+]
+2026-03-26 12:36:39,190 - analyzer - INFO - 分析进度: 17/20 - Google unveils TurboQuant, a n
+2026-03-26 12:36:40,000 - analyzer - ERROR - AI分析失败: The AI skills gap is here, says AI company, and po - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 20.149058633s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 20
+}
+]
+2026-03-26 12:36:40,000 - analyzer - INFO - 分析进度: 18/20 - The AI skills gap is here, say
+2026-03-26 12:36:40,799 - analyzer - ERROR - AI分析失败: Mercor competitor Deccan AI raises $25M, sources e - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 19.344592318s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 19
+}
+]
+2026-03-26 12:36:40,799 - analyzer - INFO - 分析进度: 19/20 - Mercor competitor Deccan AI ra
+2026-03-26 12:36:41,628 - analyzer - ERROR - AI分析失败: The least surprising chapter of the Manus story is - 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3-flash
+Please retry in 18.535327884s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 5
+}
+, retry_delay {
+  seconds: 18
+}
+]
+2026-03-26 12:36:41,629 - analyzer - INFO - 分析进度: 20/20 - The least surprising chapter o
+2026-03-26 12:36:42,129 - analyzer - INFO - 分析完成: 20 篇
+2026-03-26 12:36:42,130 - __main__ - INFO - 
+[步骤5] 筛选排序...
+2026-03-26 12:36:42,130 - analyzer - INFO - 筛选结果: 20 -> 7 -> 7
+2026-03-26 12:36:42,130 - __main__ - INFO - 筛选后: 7 篇文章
+2026-03-26 12:36:42,130 - __main__ - INFO - 
+[步骤6] 生成HTML...
+2026-03-26 12:36:42,145 - generator - INFO - 生成HTML: 7 篇文章
+2026-03-26 12:36:42,146 - __main__ - INFO - 
+[步骤7] 输出...
+2026-03-26 12:36:42,146 - sender - INFO - HTML已保存: output/daily_2026-03-26.html
+2026-03-26 12:36:42,146 - __main__ - INFO - 
+[步骤8] 更新缓存...
+2026-03-26 12:36:42,146 - __main__ - INFO - 缓存已更新: 20 条记录
+2026-03-26 12:36:42,146 - __main__ - INFO - 
+==================================================
+2026-03-26 12:36:42,146 - __main__ - INFO - 日报生成完成
+2026-03-26 12:36:42,146 - __main__ - INFO - ==================================================
+2026-03-26 13:10:55,268 - __main__ - INFO - ==================================================
+2026-03-26 13:10:55,268 - __main__ - INFO - AI 日报生成器启动
+2026-03-26 13:10:55,268 - __main__ - INFO - 时间: 2026-03-26 13:10:55
+2026-03-26 13:10:55,268 - __main__ - INFO - ==================================================
+2026-03-26 13:10:55,268 - __main__ - INFO - 已加载缓存: 20 条记录
+2026-03-26 13:10:55,268 - __main__ - INFO - 
+[步骤1] 抓取RSS源...
+2026-03-26 13:10:55,268 - fetcher - INFO - 开始并发抓取 1 个RSS源
+2026-03-26 13:10:55,268 - fetcher - INFO - 开始抓取: TechCrunch AI (https://techcrunch.com/category/artificial-intelligence/feed/)
+2026-03-26 13:10:55,390 - fetcher - INFO - 限制文章数: TechCrunch AI -> 5 篇
+2026-03-26 13:10:55,390 - fetcher - INFO - 抓取完成: TechCrunch AI (5 篇)
+2026-03-26 13:10:55,391 - fetcher - INFO - 总计抓取 5 篇文章
+2026-03-26 13:10:55,391 - __main__ - INFO - 抓取完成: 5 篇文章
+2026-03-26 13:10:55,391 - __main__ - INFO - 
+[步骤2] 去重处理...
+2026-03-26 13:10:55,391 - __main__ - INFO - 去重后: 5 篇文章
+2026-03-26 13:10:55,391 - __main__ - INFO - 
+[步骤3] 过滤已处理文章...
+2026-03-26 13:10:55,391 - __main__ - INFO - 待处理: 0 篇新文章
+2026-03-26 13:10:55,391 - __main__ - WARNING - 没有新文章需要处理

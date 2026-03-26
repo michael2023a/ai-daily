@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 日报 - 2026年03月26日</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+            background-color: #1a1a1a;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            border-bottom: 2px solid #3b82f6;
+            margin-bottom: 40px;
+        }
+        
+        .header h1 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #3b82f6;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            color: #888;
+            font-size: 14px;
+        }
+        
+        .section-title {
+            font-size: 24px;
+            font-weight: 600;
+            color: #3b82f6;
+            margin: 40px 0 20px;
+            padding-left: 15px;
+            border-left: 4px solid #3b82f6;
+        }
+        
+        /* Top 3 大卡片样式 */
+        .top-articles {
+            display: grid;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .top-card {
+            background: #2d2d2d;
+            border-radius: 12px;
+            padding: 25px;
+            border: 1px solid #404040;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .top-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+        }
+        
+        .top-card .rank {
+            display: inline-block;
+            background: #3b82f6;
+            color: #fff;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+        
+        .top-card .title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 12px;
+            text-decoration: none;
+            display: block;
+        }
+        
+        .top-card .title:hover {
+            color: #3b82f6;
+        }
+        
+        .top-card .summary {
+            color: #ccc;
+            font-size: 15px;
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+        
+        .top-card .meta {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .top-card .tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        
+        .tag {
+            background: #404040;
+            color: #aaa;
+            font-size: 12px;
+            padding: 4px 10px;
+            border-radius: 4px;
+        }
+        
+        .tag.highlight {
+            background: #3b82f6;
+            color: #fff;
+        }
+        
+        .score {
+            background: #10b981;
+            color: #fff;
+            font-weight: 600;
+            font-size: 12px;
+            padding: 4px 10px;
+            border-radius: 4px;
+        }
+        
+        .source {
+            color: #888;
+            font-size: 13px;
+        }
+        
+        /* 列表样式 */
+        .article-list {
+            display: grid;
+            gap: 15px;
+        }
+        
+        .article-item {
+            background: #252525;
+            border-radius: 8px;
+            padding: 20px;
+            border-left: 3px solid #3b82f6;
+            transition: background 0.2s;
+        }
+        
+        .article-item:hover {
+            background: #2a2a2a;
+        }
+        
+        .article-item .title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #fff;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+        }
+        
+        .article-item .title:hover {
+            color: #3b82f6;
+        }
+        
+        .article-item .summary {
+            color: #999;
+            font-size: 14px;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        
+        .article-item .meta {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        /* 统计信息 */
+        .stats {
+            background: #2d2d2d;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .stats p {
+            color: #888;
+            font-size: 14px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #666;
+            font-size: 13px;
+            margin-top: 40px;
+            border-top: 1px solid #333;
+        }
+        
+        /* 响应式 */
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .header {
+                padding: 30px 15px;
+            }
+            
+            .header h1 {
+                font-size: 24px;
+            }
+            
+            .top-card {
+                padding: 20px;
+            }
+            
+            .top-card .title {
+                font-size: 18px;
+            }
+            
+            .section-title {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 AI 日报</h1>
+            <p>2026年03月26日</p>
+        </div>
+        
+        
+        <div class="section-title">🔥 今日精选</div>
+        <div class="top-articles">
+            
+            <div class="top-card">
+                <span class="rank">TOP 1</span>
+                <a href="https://techcrunch.com/2026/03/25/meta-turns-to-ai-to-make-shopping-easier-on-instagram-and-facebook/" class="title" target="_blank">Meta turns to AI to make shopping easier on Instagram and Facebook</a>
+                <p class="summary">Meta在旗下社交应用集成生成式AI，通过提供更详尽的商品和品牌信息来优化用户的购物体验。</p>
+                <div class="meta">
+                    <div class="tags">
+                        
+                        <span class="tag highlight">产品</span>
+                        
+                        <span class="tag ">应用</span>
+                        
+                    </div>
+                    <span class="score">21.0分</span>
+                    <span class="source">TechCrunch AI · 22小时前</span>
+                </div>
+            </div>
+            
+            <div class="top-card">
+                <span class="rank">TOP 2</span>
+                <a href="https://techcrunch.com/2026/03/24/databricks-buys-two-startups-lakewatch-antimatter-siftd-ai-security/" class="title" target="_blank">Databricks bought two startups to underpin its new AI security product</a>
+                <p class="summary">Databricks利用巨额融资收购Antimatter和SiftD.ai，旨在增强其新AI安全产品的核心功能。</p>
+                <div class="meta">
+                    <div class="tags">
+                        
+                        <span class="tag highlight">产品</span>
+                        
+                        <span class="tag ">融资</span>
+                        
+                    </div>
+                    <span class="score">18.0分</span>
+                    <span class="source">TechCrunch AI · 1天前</span>
+                </div>
+            </div>
+            
+            <div class="top-card">
+                <span class="rank">TOP 3</span>
+                <a href="https://techcrunch.com/2026/03/24/anthropic-hands-claude-code-more-control-but-keeps-it-on-a-leash/" class="title" target="_blank">Anthropic hands Claude Code more control, but keeps it on a leash</a>
+                <p class="summary">Anthropic为Claude Code推出自动模式，允许AI在安全框架下自主执行任务并减少人工审批。</p>
+                <div class="meta">
+                    <div class="tags">
+                        
+                        <span class="tag highlight">大模型</span>
+                        
+                        <span class="tag ">产品</span>
+                        
+                        <span class="tag ">应用</span>
+                        
+                    </div>
+                    <span class="score">18.0分</span>
+                    <span class="source">TechCrunch AI · 1天前</span>
+                </div>
+            </div>
+            
+        </div>
+        
+        
+        
+        <div class="section-title">📰 更多资讯</div>
+        <div class="article-list">
+            
+            <div class="article-item">
+                <a href="https://techcrunch.com/2026/03/24/openais-sora-was-the-creepiest-app-on-your-phone-now-its-shutting-down/" class="title" target="_blank">OpenAI’s Sora was the creepiest app on your phone — now it’s shutting down</a>
+                <p class="summary">OpenAI宣布关闭基于Sora模型的社交应用，尽管底层视频生成技术强大，但纯AI内容社交流缺乏持续吸引力。</p>
+                <div class="meta">
+                    <div class="tags">
+                        
+                        <span class="tag">大模型</span>
+                        
+                        <span class="tag">产品</span>
+                        
+                    </div>
+                    <span class="score">18.0分</span>
+                    <span class="source">TechCrunch AI</span>
+                </div>
+            </div>
+            
+            <div class="article-item">
+                <a href="https://techcrunch.com/2026/03/24/spotify-tests-new-tool-to-stop-ai-slop-from-being-attributed-to-real-artists/" class="title" target="_blank">Spotify tests new tool to stop AI slop from being attributed to real artists</a>
+                <p class="summary">Spotify测试新工具，允许艺人自主审核与其关联的曲目，旨在防止AI生成的劣质内容被错误挂名在真实艺人名下。</p>
+                <div class="meta">
+                    <div class="tags">
+                        
+                        <span class="tag">产品</span>
+                        
+                        <span class="tag">应用</span>
+                        
+                    </div>
+                    <span class="score">17.0分</span>
+                    <span class="source">TechCrunch AI</span>
+                </div>
+            </div>
+            
+            <div class="article-item">
+                <a href="https://techcrunch.com/2026/03/24/with-3-5b-in-fresh-capital-kleiner-perkins-is-going-all-in-on-ai/" class="title" target="_blank">With $3.5B in fresh capital, Kleiner Perkins is going all in on AI</a>
+                <p class="summary">硅谷顶级风投Kleiner Perkins筹集35亿美元新资金，将全面投向AI领域早期及成长期初创企业。</p>
+                <div class="meta">
+                    <div class="tags">
+                        
+                        <span class="tag">融资</span>
+                        
+                    </div>
+                    <span class="score">17.0分</span>
+                    <span class="source">TechCrunch AI</span>
+                </div>
+            </div>
+            
+            <div class="article-item">
+                <a href="https://techcrunch.com/2026/03/24/kentucky-woman-rejects-26-million-offer-to-turn-her-farm-into-a-data-center/" class="title" target="_blank">Kentucky woman rejects $26M offer to turn her farm into a data center</a>
+                <p class="summary">肯塔基州一农场主拒绝了某头部AI公司2600万美元的收购提议，该提议旨在将农场改建为数据中心。</p>
+                <div class="meta">
+                    <div class="tags">
+                        
+                        <span class="tag">应用</span>
+                        
+                    </div>
+                    <span class="score">12.0分</span>
+                    <span class="source">TechCrunch AI</span>
+                </div>
+            </div>
+            
+        </div>
+        
+        
+        <div class="stats">
+            <p>📊 今日抓取 20 条，筛选后 7 条</p>
+        </div>
+        
+        <div class="footer">
+            <p>AI 日报生成器 · 数据来源：TechCrunch / Hacker News / 布沙伊洞穴 等</p>
+            <p style="margin-top: 8px; color: #555;">由 AI 自动生成，仅供参考</p>
+        </div>
+    </div>
+</body>
+</html>

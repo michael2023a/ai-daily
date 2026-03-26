@@ -21,9 +21,10 @@ logger = logging.getLogger(__name__)
 class RSSFetcher:
     """RSS异步抓取器"""
     
-    def __init__(self, timeout: int = 30, max_concurrent: int = 6):
+    def __init__(self, timeout: int = 30, max_concurrent: int = 6, max_articles_per_feed: int = 0):
         self.timeout = aiohttp.ClientTimeout(total=timeout)
         self.semaphore = asyncio.Semaphore(max_concurrent)
+        self.max_articles_per_feed = max_articles_per_feed  # 0 表示不限制
     
     async def fetch_url(self, url: str) -> Optional[bytes]:
         """异步获取URL内容"""
@@ -173,6 +174,11 @@ class RSSFetcher:
                     # 避免请求过快
                     await asyncio.sleep(0.5)
         
+        # 限制文章数量
+        if self.max_articles_per_feed > 0 and len(articles) > self.max_articles_per_feed:
+            articles = articles[:self.max_articles_per_feed]
+            logger.info(f"限制文章数: {name} -> {len(articles)} 篇")
+            
         logger.info(f"抓取完成: {name} ({len(articles)} 篇)")
         return articles
     
