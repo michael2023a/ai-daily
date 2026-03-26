@@ -84,9 +84,9 @@ output:
   email:
     smtp_server: "smtp.gmail.com"
     smtp_port: 587
-    smtp_username: "michael0210c@gmail.com"
+    smtp_username: "your-email"
     smtp_password: "password"
-    from_addr: "michael0210c@gmail.com"
+    from_addr: "your-email"
     to_addrs:
       - "recipient@example.com"
     subject: "AI 日报 - {date}"
