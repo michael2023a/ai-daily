@@ -6,13 +6,13 @@ ai_backend: gemini
 
 # Kimi API 配置（OpenAI 兼容接口）
 kimi:
-  api_key: "sk-kimi-bPfPa7Ssnn0gZG8mIWWe2YTagpRvCz6Ed7cPNoz4gZ6WfPqA9GmcPZ7eq36xKNca"
+  api_key: "your-api"
   base_url: "https://api.moonshot.cn/v1"
   model: "kimi-k2.5"
 
 # Gemini API 配置
 gemini:
-  api_key: "AIzaSyCNCK2BEUKw9b0J45psME9dTBbutEMT0x4"
+  api_key: "your-api"
   model: "gemini-3-flash-preview"
 
 # RSS 源配置
