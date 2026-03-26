@@ -32,12 +32,12 @@ class AIAnalyzer:
                 api_key=kimi_config.get('api_key'),
                 base_url=kimi_config.get('base_url')
             )
-            self.model = kimi_config.get('model', 'moonshot-v1-8k')
+            self.model = kimi_config.get('model', 'kimi-k2.5')
             
         elif self.backend == 'gemini':
             gemini_config = config.get('gemini', {})
             genai.configure(api_key=gemini_config.get('api_key'))
-            self.model = gemini_config.get('model', 'gemini-pro')
+            self.model = gemini_config.get('model', 'gemini-3-flash-preview')
         
         logger.info(f"AI后端初始化: {self.backend}")
     
